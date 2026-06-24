@@ -1,0 +1,1454 @@
+{
+  "timestamp": "2026-06-24T05:43:29.494751",
+  "total_products": 175,
+  "no_images": 2,
+  "single_image": 12,
+  "multi_image": 161,
+  "categories": {
+    "Sports & Fitness": [
+      {
+        "id": 8780394528950,
+        "title": "13-Piece Resistance Bands Set - Exercise Bands with Handles, Door Anchor & Carry Bag",
+        "handle": "11-piece-resistance-bands-set-exercise-bands-with-handles-door-anchor-carry-bag",
+        "images": 1,
+        "tags": "exercise bands, fitness equipment, home gym, Pilates, resistance bands, strength training, workout bands, yoga"
+      }
+    ],
+    "Fitness Equipment": [
+      {
+        "id": 8744818245814,
+        "title": "13-Piece Yoga & Pilates Set - Home Fitness Equipment",
+        "handle": "yoga-pilates-set-13-piece",
+        "images": 7,
+        "tags": "athletics, epic trends, exercise equipment, fitness, home workout, pilates, trending, yoga"
+      },
+      {
+        "id": 8754739708086,
+        "title": "Advanced Dog Training Remote Kit \u2014 990FT Range Waterproof Collar",
+        "handle": "advanced-dog-training-remote-kit",
+        "images": 2,
+        "tags": "adjustable, athletics, barkcollar, dogtraining, durable, fitness, lcd, longrange, multifunctional, rechargeable, remotecontrol, waterproof"
+      },
+      {
+        "id": 8744818409654,
+        "title": "Grip Strengthener \u2014 Spring Finger Exerciser for Hand & Forearm Training",
+        "handle": "grip-strengthener-spring-grip-finger",
+        "images": 9,
+        "tags": "athletics, epic trends, exercise equipment, fitness, home workout, pilates, trending, yoga"
+      },
+      {
+        "id": 8754741018806,
+        "title": "Intelligent Anti-Bark Device \u2014 Ultrasonic & Shock Training Collar",
+        "handle": "intelligent-dog-barking-stop-device",
+        "images": 2,
+        "tags": "absplastic, adjustablesensitivity, athletics, barkingcontrol, digitaldisplay, fitness, humanetraining, outdooruse, petcare, quiethome, shockcollar, weatherproof"
+      },
+      {
+        "id": 8744818442422,
+        "title": "Muscle Boost Gummies - Pre/Post Workout Supplements for Muscle Recovery",
+        "handle": "muscle-boost-gummies",
+        "images": 6,
+        "tags": "athletics, epic trends, fitness, trending"
+      },
+      {
+        "id": 8771409576118,
+        "title": "Muscle Massage Gun - Portable Handheld Deep Tissue Massager for Pain Relief",
+        "handle": "muscle-massage-gun",
+        "images": 7,
+        "tags": "athletics, fitness"
+      },
+      {
+        "id": 8773007376566,
+        "title": "Premium Yoga Mat \u2014 Non-Slip Extra Thick Fitness Exercise Mat",
+        "handle": "premium-yoga-mat",
+        "images": 12,
+        "tags": "athletics, fitness"
+      },
+      {
+        "id": 8754740756662,
+        "title": "Rechargeable Dog Training Collar \u2014 Shock & Vibration Remote Control",
+        "handle": "rechargeable-electric-shock-vibration-dog",
+        "images": 7,
+        "tags": "adjustable, athletics, behavioral, comfortable, durable, fitness, humane, intelligent, lightweight, multimode, safe, stylish"
+      },
+      {
+        "id": 8773970165942,
+        "title": "Scalp Massager Comb \u2014 Electric Head Massager for Hair Growth",
+        "handle": "comb-scalp-massager",
+        "images": 8,
+        "tags": "athletics, fitness"
+      },
+      {
+        "id": 8780579569846,
+        "title": "Smart Posture Corrector with Vibration Reminder - Rechargeable Back Brace for Work & Study",
+        "handle": "smart-posture-corrector-with-vibration-reminder-rechargeable-back-brace-for-work-study",
+        "images": 1,
+        "tags": "back brace, ergonomic, fitness gadget, office wellness, posture corrector, posture trainer, smart posture, TikTok viral, vibration reminder"
+      },
+      {
+        "id": 8773009998006,
+        "title": "Ultra-Thick Non-Slip Yoga Mat \u2014 Extra Cushion Fitness Exercise Mat",
+        "handle": "ultra-thick-non-slip-yoga-mat",
+        "images": 22,
+        "tags": "athletics, fitness"
+      },
+      {
+        "id": 8773008949430,
+        "title": "Yoga Acupressure Mat & Pillow Set \u2014 Back Pain Relief Massage Cushion",
+        "handle": "yoga-acupressure-mat-pillow-set",
+        "images": 28,
+        "tags": "athletics, fitness"
+      }
+    ],
+    "Electronics & Tech": [
+      {
+        "id": 8745945694390,
+        "title": "20000mAh Solar Power Bank - Portable Phone Charger",
+        "handle": "solar-power-bank-20000mah",
+        "images": 8,
+        "tags": "electronics, epic trends, gadgets, phone accessories, tech gadgets, trending, wireless charging"
+      },
+      {
+        "id": 8746115727542,
+        "title": "3-in-1 Wireless Charging Station - Fast Qi Charging for iPhone, Apple Watch & AirPods",
+        "handle": "3-in-1-wireless-charging-station-fast-qi",
+        "images": 9,
+        "tags": "3 in 1 charging station, airpods charger, apple charger, apple watch charger, charging dock, desk organizer, electronics, fast charging, gadgets, gift for her, gift for him, iphone charger, multiple device charger, qi charger, wireless charger, wireless charging pad"
+      },
+      {
+        "id": 8745142911158,
+        "title": "3-in-1 Wireless Charging Station \u2014 Fast Qi Pad for Samsung & iPhone",
+        "handle": "wekefon-wireless-charging-station-samsungwireless",
+        "images": 3,
+        "tags": "3-in-1 charging station, apple charger, electronics, epic trends, fast charge, gadgets, multi-device charger, phone charger, samsung charger, trending, wireless charger, wireless charging pad"
+      },
+      {
+        "id": 8746118283446,
+        "title": "5-in-1 Magnetic Wireless Charging Station - USB-C, Watch, AirPods & Phone Charger",
+        "handle": "5-in-1-magnetic-wireless-charging-station-usbc",
+        "images": 9,
+        "tags": "5 in 1 charging station, airpods charger, apple watch charger, charging dock, desk organizer, electronics, fast charging, gadgets, iphone charger, magnetic charger, magsafe charger, multiple device charger, usb-c charger, wireless charger"
+      },
+      {
+        "id": 8771874095286,
+        "title": "Ceramic Health Monitoring Smart Ring \u2014 Fitness Tracker Ring",
+        "handle": "ceramic-health-monitoring-smart-ring",
+        "images": 20,
+        "tags": "electronics, gadgets"
+      },
+      {
+        "id": 8745224110262,
+        "title": "Forsining Luxury Automatic Watch - Waterproof Leather Strap",
+        "handle": "forsining-luxury-automatic-watch-leather-strap",
+        "images": 9,
+        "tags": "automatic movement, automatic watch, classic watch, dress watch, electronics, fashion watch, formal watch, forsining watch, gadgets, leather strap watch, luxury watch, mechanical watch, mens accessories, mens watch, self-winding watch, skeleton watch, waterproof watch"
+      },
+      {
+        "id": 8745944383670,
+        "title": "funkawa 18500 3.2V LiFePO4 Solar Batteries - 3-Pack Rechargeable",
+        "handle": "funkawa-18500-3-2v-solar-batteries",
+        "images": 2,
+        "tags": "desk accessories, electronics, epic trends, gadgets, home decor, LED lighting, phone accessories, tech gadgets, trending, wireless charging"
+      },
+      {
+        "id": 8754740527286,
+        "title": "LED Pet Collar \u2014 USB Rechargeable Luminous Necklace with 3 Modes",
+        "handle": "usb-rechargeable-pet-luminous-collar",
+        "images": 8,
+        "tags": "adjustable, comfortable, durable, electronics, flashing, gadgets, led, lightweight, multicolor, night-safety, usb-powered, water-resistant"
+      },
+      {
+        "id": 8755862831286,
+        "title": "LiFePO4 Solar Battery 3.2V 18500 \u2014 Rechargeable for Solar Lights",
+        "handle": "jessy-18500-3-2v-rechargeable-solar",
+        "images": 2,
+        "tags": "durable, ecofriendly, electronics, flashlightbattery, gadgets, highcapacity, lifepo4, longlasting, nonstandardsize, outdoorlighting, rechargeable, solarcompatible"
+      },
+      {
+        "id": 8746115858614,
+        "title": "Magnetic Wireless Charger \u2014 Fast Qi Charging Pad for iPhone & Android",
+        "handle": "magnetic-wireless-charger",
+        "images": 18,
+        "tags": "electronics, epic trends, gadgets, phone accessories, tech gadgets, trending, wireless charging"
+      },
+      {
+        "id": 8746118217910,
+        "title": "Mini Portable Neck Fan - USB Rechargeable, 3 Speed Settings, Hands-Free Personal Fan",
+        "handle": "mini-portable-neck-fan-usb-rechargeable",
+        "images": 11,
+        "tags": "cooling fan, desk fan, electronics, gadgets, hands free fan, hot weather accessories, mini fan, neck fan, outdoor fan, personal cooling, personal fan, portable cooling, portable fan, rechargeable fan, summer fan, travel fan, usb fan"
+      },
+      {
+        "id": 8746118185142,
+        "title": "Mini Turbo Ice Cooling Fan \u2014 USB Desktop Fan for Office & Home",
+        "handle": "mini-turbo-ice-cooling-usb",
+        "images": 19,
+        "tags": "electronics, epic trends, gadgets, trending"
+      },
+      {
+        "id": 8755862667446,
+        "title": "Portable Digital Tire Inflator - Auto Stop, LED Light, USB-C Rechargeable, 12V Car Pump",
+        "handle": "portable-digital-tire-inflator-auto-stop",
+        "images": 11,
+        "tags": "12V air pump, air pump, auto stop pump, bike pump, car accessories, car emergency kit, car maintenance, digital tire gauge, electronics, emergency tools, gadgets, led flashlight, portable air compressor, tire inflator, tire pressure, usb-c rechargeable"
+      },
+      {
+        "id": 8746115793078,
+        "title": "Portable Wireless Air Suction Pump \u2014 Vacuum Sealer for Food Storage",
+        "handle": "portable-wireless-air-suction-pump",
+        "images": 18,
+        "tags": "electronics, epic trends, gadgets, phone accessories, tech gadgets, trending, wireless charging"
+      },
+      {
+        "id": 8746115596470,
+        "title": "Round Magnetic HD Projection Screen Phone Case \u2014 Portable Cinema",
+        "handle": "round-magnetic-projection-screen-phone",
+        "images": 29,
+        "tags": "electronics, epic trends, gadgets, trending"
+      },
+      {
+        "id": 8746118545590,
+        "title": "Smart Eye Massager \u2014 Heat & Vibration Therapy for Eye Strain Relief",
+        "handle": "smart-eye-massager-heat-vibration",
+        "images": 6,
+        "tags": "electronics, epic trends, gadgets, trending"
+      },
+      {
+        "id": 8746118348982,
+        "title": "Smart Temperature Display Cup \u2014 LED Insulated Coffee Mug",
+        "handle": "smart-temperature-display-insulated-cup",
+        "images": 18,
+        "tags": "electronics, epic trends, gadgets, trending"
+      },
+      {
+        "id": 8746118381750,
+        "title": "Smart Thermos Bottle \u2014 Temperature Display Insulated Water Bottle",
+        "handle": "smart-thermos-bottle-temp-display",
+        "images": 17,
+        "tags": "electronics, epic trends, gadgets, trending"
+      },
+      {
+        "id": 8745222865078,
+        "title": "Smart Watch for Men - AMOLED Display Bluetooth Calling IP68 Waterproof",
+        "handle": "smart-watch-men-amoled-bluetooth-calling-waterproof",
+        "images": 2,
+        "tags": "amoled watch, bluetooth calling watch, digital watch, electronics, fitness tracker, gadgets, health tracker, heart rate monitor, ip68 watch, mens accessories, mens gift, mens smart watch, sleep tracker, smart watch, sports watch, step counter, waterproof smartwatch, waterproof watch"
+      },
+      {
+        "id": 8745943793846,
+        "title": "Solar Laptop Backpack - 20W USB Charging Panel Waterproof",
+        "handle": "solar-laptop-backpack-usb-charging-waterproof",
+        "images": 9,
+        "tags": "charging backpack, commuter backpack, electronics, gadgets, hiking backpack, laptop backpack, mens backpack, outdoor gear, portable power, solar backpack, solar charger, solar panel backpack, tech backpack, travel backpack, USB charging backpack, waterproof backpack, waterproof laptop bag, womens backpack"
+      },
+      {
+        "id": 8745945530550,
+        "title": "Solar Wireless Power Bank \u2014 20000mAh Waterproof Portable Charger",
+        "handle": "solar-wireless-power-bank",
+        "images": 28,
+        "tags": "electronics, epic trends, gadgets, outdoor charger, phone charger, portable charger, power bank, solar charger, solar panel, solar power bank, trending, waterproof charger"
+      },
+      {
+        "id": 8763186086070,
+        "title": "Stainless Steel Cat Spoon \u2014 Novelty Stirring Spoon for Coffee & Dessert",
+        "handle": "stainless-steel-cat-spoon-stirring",
+        "images": 11,
+        "tags": "cat accessories, cat spoon, coffee accessories, coffee stirrer, dessert spoon, electronics, epic trends, gadgets, kitchen utensils, stainless steel spoon, trending"
+      },
+      {
+        "id": 8746118054070,
+        "title": "USB Rechargeable Halter Fan \u2014 Wearable Personal Cooling Fan",
+        "handle": "usb-rechargeable-halter-fan",
+        "images": 18,
+        "tags": "cooling fan, electronics, epic trends, gadgets, halt fan, halter neck fan, personal fan, portable fan, rechargeable fan, summer fan, trending, usb fan, wearable fan"
+      },
+      {
+        "id": 8746115891382,
+        "title": "USB Rechargeable Neck Fan \u2014 Wearable Personal Cooling Fan",
+        "handle": "usb-rechargeable-neck-hanging-fan",
+        "images": 25,
+        "tags": "cooling fan, electronics, epic trends, gadgets, handheld fan, neck fan, personal fan, portable fan, rechargeable fan, summer fan, trending, usb fan, wearable fan"
+      },
+      {
+        "id": 8745944154294,
+        "title": "Waterproof Solar Power Bank \u2014 20000mAh Portable Phone Charger",
+        "handle": "waterproof-solar-power-bank",
+        "images": 26,
+        "tags": "durable, electronics, emergency backup, gadgets, outdoor, portable charging, power bank, solar charger, travel, waterproof"
+      }
+    ],
+    "Beauty & Personal Care": [
+      {
+        "id": 8789933162678,
+        "title": "3 Pcs Disposable Facial and Eyebrow Razor Set",
+        "handle": "3-pcs-disposable-facial-and-eyebrow-razor-set",
+        "images": 5,
+        "tags": ""
+      },
+      {
+        "id": 8788520927414,
+        "title": "Dermaplaning Tool for Women - Facial Eyebrow Razor with Precision Blade for Peach Fuzz Removal & Exfoliation",
+        "handle": "facial-and-eyebrow-razor-dermaplaning-tool-for-women",
+        "images": 4,
+        "tags": ""
+      },
+      {
+        "id": 8789777350838,
+        "title": "Electric Makeup Brush Cleaner & Dryer \u2013 The Perfect Gift for Makeup Lovers",
+        "handle": "automatic-brush-cleaner-electric-makeup-brush-cleaning-machine-fast-clean-dryer",
+        "images": 5,
+        "tags": "Beauty, beauty gift, birthday gift for her, bridal gift, electric brush cleaner, gift, holiday gift, makeup brush cleaner, makeup organizer, skincare, UV sanitizer"
+      },
+      {
+        "id": 8779800248502,
+        "title": "Hair Identifier Spray for Dermaplaning - Professional Face Shaving Guide",
+        "handle": "hair-identifier-spray-for-dermaplaning",
+        "images": 13,
+        "tags": "beauty tool, dermaplaning, exfoliation, face shaving, hair identifier spray, peach fuzz, skincare, TikTok viral"
+      },
+      {
+        "id": 8771046670518,
+        "title": "IPL Photon Skin Rejuvenation Device \u2014 At-Home Beauty Treatment",
+        "handle": "ipl-photon-skin-rejuvenation-beauty-mask-device",
+        "images": 17,
+        "tags": "beauty, skincare"
+      },
+      {
+        "id": 8773969608886,
+        "title": "Kemei Professional Hair Clipper Set \u2014 Cordless Barber Trimmer",
+        "handle": "kemei-professional-hair-clipper-set",
+        "images": 4,
+        "tags": "beauty, grooming, Hair Clipper, Hair Clipper  set, skincare"
+      },
+      {
+        "id": 8788521517238,
+        "title": "Multipurpose Dermaplaning Eyebrow Razor - Exfoliating Facial Trimmer for Peach Fuzz Removal",
+        "handle": "multipurpose-eyebrow-razor-and-dermaplaning-tool",
+        "images": 5,
+        "tags": ""
+      },
+      {
+        "id": 8780395151542,
+        "title": "Nano Mist Sprayer \u2014 Portable Electric Facial Mister Humidifier",
+        "handle": "kingsmile-nano-mist-sprayer-electric-nano-mister-portable-face-mister-for-eyelash-extensions-daily-care-mini-face-humidifier-facial-mister-with-1oz-30ml-large-capacity-screwing-water-tank-black",
+        "images": 4,
+        "tags": "auto accessories, car, epic trends, travel, trending"
+      },
+      {
+        "id": 8772995907766,
+        "title": "Oatmeal Honey Goats Milk Soap \u2014 Natural Bar for Sensitive Skin",
+        "handle": "oatmeal-honey-goats-milk-soap-bar-4-oz-natural-bar-soap-for-women-men-kids-itchy-skin-eczema-psoriasis-rash-sunburn-skincare-calming-colloidal-oatmeal-face-cleanser-body-wash-2-pack",
+        "images": 4,
+        "tags": "beauty, skincare"
+      },
+      {
+        "id": 8780332105910,
+        "title": "Onion Hair Growth Oil Spray \u2014 Natural Hair Regrowth Treatment",
+        "handle": "onion-hair-growth-oil-spray",
+        "images": 9,
+        "tags": "beauty, epic trends, hair care, styling, trending"
+      },
+      {
+        "id": 8789932671158,
+        "title": "Photon Skin Rejuvenation Device with Face Mask",
+        "handle": "photon-skin-rejuvenation-device-with-face-mask",
+        "images": 1,
+        "tags": "acnerepair, antiaging, colortherapy, detoxify, facialcare, lightweight, poretightening, sebumcontrol, skinhealth, usbcharged"
+      },
+      {
+        "id": 8773969707190,
+        "title": "Skin Rejuvenation Facial Beauty Device \u2014 LED Light Therapy Massager",
+        "handle": "skin-rejuvenation-facial-beauty-device",
+        "images": 8,
+        "tags": "beauty, Beauty Instrument, Color Light Therapy, LED light therapy, Radiant skin, Skin brightening, Skin firming, Skin Rejuvenation, Skin soothing, skincare, Smart facial device"
+      },
+      {
+        "id": 8773969772726,
+        "title": "Soothing Body Oil \u2014 Hydrating Massage Oil for Dry Skin",
+        "handle": "soothing-body-oil",
+        "images": 11,
+        "tags": "beauty, skincare"
+      }
+    ],
+    "Auto Accessories": [
+      {
+        "id": 8745220735158,
+        "title": "360\u00b0 Rear View Mirror Phone Holder \u2014 Car Mount Navigation Stand",
+        "handle": "360-rear-view-mirror-phone",
+        "images": 11,
+        "tags": "accessories, auto, auto accessories, car accessories, epic trends, trending, vehicle gadgets"
+      },
+      {
+        "id": 8777941909686,
+        "title": "Cat Wicked Ball Toy \u2014 Self-Rotating Interactive USB Pet Toy",
+        "handle": "pet-new-cat-wicked-ball-toy-intelligent-ball-usb-cat-toys-self-rotating-ball-automatic-rotation-ball",
+        "images": 20,
+        "tags": "auto accessories, car, cat, dog, electronics, epic trends, pet supplies, pets, portable, tech gadgets, travel, trending"
+      },
+      {
+        "id": 8777989652662,
+        "title": "Dog Wireless Fence & Training Collar \u2014 990FT Range, Waterproof",
+        "handle": "1set-990ft-range-dog-wireless-fence-remote-training-collar-ipx6-waterproof-receiver-with-0-9-levels-beep-vibration-shock-mode-4-channels-rechargeable-transmitter-system",
+        "images": 11,
+        "tags": "auto accessories, cat, dog, electronics, epic trends, pet supplies, pets, portable, tech gadgets, trending"
+      },
+      {
+        "id": 8777942597814,
+        "title": "Mini Electric Garlic Chopper \u2014 Cordless Food Mincer 8.45oz",
+        "handle": "mini-electric-garlic-chopper-8-45oz-cordless-garlic-mincer-food-chopper-rechargeable-food-blender-chili-nut-onion-pepper-meat-ginger-food",
+        "images": 12,
+        "tags": "auto accessories, cooking, epic trends, home, kitchen, trending"
+      },
+      {
+        "id": 8777942204598,
+        "title": "Pet Dog Carrier Backpack \u2014 Double Shoulder Portable Travel Bag",
+        "handle": "pet-dog-carrier-bag-carrier-for-dogs-backpack-out-double-shoulder-portable-travel-backpack-outdoor-dog-carrier-bag-travel",
+        "images": 12,
+        "tags": "auto accessories, car, cat, dog, epic trends, pet supplies, pets, travel, trending"
+      },
+      {
+        "id": 8777988178102,
+        "title": "Reflective Airtag Collar Case \u2014 Waterproof Pet Tracker Holder",
+        "handle": "reflective-collar-waterproof-holder-case-for-airtag-air-tag-airtags-protective-cover-cat-dog-kitten-puppy-nylon-collar",
+        "images": 19,
+        "tags": "auto accessories, cat, dog, epic trends, pet supplies, pets, trending"
+      }
+    ],
+    "Kitchen": [
+      {
+        "id": 8817461166262,
+        "title": "4-Grid Silicone Ice Cube Mold \u2014 Cylindrical Ice Maker",
+        "handle": "cylindrical-ice-cube-silicone-mold",
+        "images": 12,
+        "tags": "cocktail ice, cylindrical ice, ice cube mold, kitchen gadget, silicone mold, whiskey ice"
+      }
+    ],
+    "Electronics": [
+      {
+        "id": 8780455018678,
+        "title": "5-Pack Fast Charger USB Cable \u2014 Lightning Cord for iPhone",
+        "handle": "5-pack-fast-charger-usb-cable-for-iphone-6-7-8plus-iphone-xr-xs-max-12-13-14-pro",
+        "images": 16,
+        "tags": "electronics, epic trends, portable, tech gadgets, trending"
+      },
+      {
+        "id": 8783628468406,
+        "title": "AI Smart Bluetooth Translation Earbuds - Budget-Friendly Real-Time Voice Translator with Digital Display",
+        "handle": "ai-smart-bluetooth-translation-earbuds",
+        "images": 16,
+        "tags": "AI translator, bluetooth earbuds, budget earbuds, budget friendly, gadget finds, language translator, tiktok mademebuyit, translation earbuds, voice control"
+      },
+      {
+        "id": 8780394397878,
+        "title": "Portable Neck Fan - Bladeless USB Rechargeable 8000mAh with LED Display",
+        "handle": "portable-neck-fan-bladeless-usb-rechargeable-8000mah-with-led-display",
+        "images": 1,
+        "tags": "bladeless fan, neck fan, outdoor gear, portable fan, summer essentials, TikTok viral, travel accessories"
+      },
+      {
+        "id": 8789327249590,
+        "title": "PUSKILL DDR4 16GB 3200MHz RAM for Desktop Computers",
+        "handle": "puskill-ddr4-16gb-3200mhz-ram-for-desktop-computers",
+        "images": 3,
+        "tags": ""
+      },
+      {
+        "id": 8777985884342,
+        "title": "R6 Smart Ring \u2014 Health Monitoring Fitness Tracker with Long Battery",
+        "handle": "r6-smart-ring-advanced-health-monitoring-with-long-lasting-endurance",
+        "images": 28,
+        "tags": "electronics, epic trends, exercise, fitness, home gym, smart tech, trending, wearable, workout"
+      },
+      {
+        "id": 8789337276598,
+        "title": "Samsung DDR4 8GB 2133MHz Memory Module for Laptops",
+        "handle": "samsung-ddr4-8gb-2133mhz-memory-module-for-laptops",
+        "images": 15,
+        "tags": ""
+      },
+      {
+        "id": 8779796742326,
+        "title": "Smart WiFi Plug - Voice Control Socket Compatible with Alexa & Google Home",
+        "handle": "smart-wifi-socket-with-voice-control-and-remote-app",
+        "images": 8,
+        "tags": "alexa, electronics, energy monitor, google home, home automation, smart home, smart plug, voice control, wifi plug"
+      },
+      {
+        "id": 8783625224374,
+        "title": "Wireless Bluetooth Translation Earbuds - 144 Language Real-Time Voice Translator, Touch Control, Portable for Travel Meetings",
+        "handle": "wireless-bluetooth-translation-earbuds",
+        "images": 4,
+        "tags": "144 languages, AI translator, bluetooth earbuds, gadget finds, language translator, portable earphones, tiktok mademebuyit, translation earbuds, travel gadgets"
+      }
+    ],
+    "Kitchen Utensils": [
+      {
+        "id": 8799142609078,
+        "title": "6-Piece High-Temperature Baking Tool Set \u2014 Silicone Kitchen Utensils (5 Colors)",
+        "handle": "6-piece-high-temperature-baking-tool-set",
+        "images": 5,
+        "tags": "6-piece set, baking accessories, baking tools, colorful, food grade, heat resistant, kitchen essentials, kitchen gadgets, silicone utensils"
+      },
+      {
+        "id": 8799141429430,
+        "title": "High-Temperature Baking Tool Set \u2014 Food-Grade Silicone Kitchen Utensils",
+        "handle": "high-temperature-baking-tool-set",
+        "images": 1,
+        "tags": "baking accessories, baking tools, food grade, heat resistant, kitchen essentials, kitchen gadgets, silicone utensils"
+      }
+    ],
+    "null": [
+      {
+        "id": 8789747859638,
+        "title": "6-Piece Matte Lipstick Gift Set \u2013 Waterproof Long-Lasting Lip Gloss",
+        "handle": "6-boxes-of-matte-non-stick-cup-waterproof-lipstick-long-lasting-lip-gloss",
+        "images": 8,
+        "tags": "beauty gift, birthday, bridal, gift, lipstick, long-lasting, makeup gift set, matte, mothers day, valentine, waterproof"
+      },
+      {
+        "id": 8779811160246,
+        "title": "AI Smart Glasses \u2014 HD Camera Strap with Anti-Shake Recording",
+        "handle": "ai-shooting-smart-glasses-strap-camera-hd-anti-shake-shooting",
+        "images": 6,
+        "tags": "null"
+      },
+      {
+        "id": 8789922250934,
+        "title": "Compatible with Apple, Flowing Ligh Magnetic Streamer Data Line Cable for Iphone Android Typec",
+        "handle": "compatible-with-apple-flowing-ligh-magnetic-streamer-data-line-cable-for-iphone-android-typec",
+        "images": 17,
+        "tags": "null"
+      },
+      {
+        "id": 8789777023158,
+        "title": "G-Shaped Smart LED Lamp \u2013 Bluetooth Speaker, Wireless Charger & Mood Light | Perfect Gift",
+        "handle": "new-intelligent-g-shaped-led-lamp-bluetooth-speake-wireless-charger-atmosphere-lamp-app-control-for-bedroom-home-decor",
+        "images": 15,
+        "tags": "alarm clock, bedroom decor, bluetooth speaker, gift, gift for her, gift for him, home decor, housewarming, LED lamp, mood light, night light, RGB, smart lamp, wireless charger"
+      }
+    ],
+    "": [
+      {
+        "id": 8792553324726,
+        "title": "7-Color LED Light Therapy Facial Mask",
+        "handle": "7-color-led-light-therapy-facial-mask",
+        "images": 18,
+        "tags": "acne treatment, anti-aging, beauty mask, home skincare, led facial mask, light therapy mask, phototherapy device"
+      },
+      {
+        "id": 8807313703094,
+        "title": "Bath Bombs Gift Box, Set of 14 Big 100% Natural Relaxing Bath Bombs",
+        "handle": "bath-bombs-gift-box-set-of-14-big-100-natural-relaxing-bath-bombs",
+        "images": 10,
+        "tags": ""
+      },
+      {
+        "id": 8804413866166,
+        "title": "Car Key Remote Shell",
+        "handle": "car-key-remote-shell",
+        "images": 4,
+        "tags": ""
+      },
+      {
+        "id": 8792580980918,
+        "title": "Elastic LED Belt",
+        "handle": "elastic-led-belt",
+        "images": 3,
+        "tags": ""
+      },
+      {
+        "id": 8792552636598,
+        "title": "Iontophoresis Facial Skin Care Device with LED Light Therapy",
+        "handle": "iontophoresis-facial-skin-care-device-with-led-light-therapy",
+        "images": 18,
+        "tags": ""
+      },
+      {
+        "id": 8807316488374,
+        "title": "Lizush All Natural Lavender Gift Box with Bath Bomb and Shower Steamer - bath & body products",
+        "handle": "lizush-all-natural-lavender-gift-box-with-bath-bomb-and-shower-steamer-bath-body-products",
+        "images": 9,
+        "tags": ""
+      },
+      {
+        "id": 8799032148150,
+        "title": "Men's Sauna Body Shaper Waist Trainer and Slimming Belt",
+        "handle": "mens-sauna-body-shaper-waist-trainer-and-slimming-belt",
+        "images": 8,
+        "tags": ""
+      },
+      {
+        "id": 8807386611894,
+        "title": "Men's Slimming Body Shaper Waist Trainer and Vest",
+        "handle": "mens-slimming-body-shaper-waist-trainer-and-vest",
+        "images": 13,
+        "tags": ""
+      },
+      {
+        "id": 8792552833206,
+        "title": "Silicone LED Light Therapy Mask",
+        "handle": "silicone-led-light-therapy-mask",
+        "images": 6,
+        "tags": ""
+      }
+    ],
+    "Beauty Device": [
+      {
+        "id": 8788357185718,
+        "title": "7-Color LED Photon Facial Mask \u2014 Skin Rejuvenation Beauty Device",
+        "handle": "photon-rejuvenation-led-facial-mask",
+        "images": 12,
+        "tags": "beauty, epic trends, led, light therapy, skincare, trending"
+      },
+      {
+        "id": 8780394266806,
+        "title": "Facial Steamer \u2014 Nano Ionic Deep Cleaning Device for Skincare",
+        "handle": "crybeno-facial-steamer-for-face-nano-ionic-face-steamer-for-facial-deep-cleaning-hot-mist-face-humidifier-set-for-women-men-moisturizing-cleansing-pores-with-blackhead-remover-kit-purple",
+        "images": 4,
+        "tags": "beauty, epic trends, personal care, skincare, trending"
+      },
+      {
+        "id": 8788351647926,
+        "title": "LED Face Mask \u2014 Full-Color Cosplay Party Mask with Adjustable Strap",
+        "handle": "led-face-mask",
+        "images": 14,
+        "tags": "beauty, epic trends, led, light therapy, skincare, trending"
+      },
+      {
+        "id": 8778684924086,
+        "title": "LED Face Mask \u2014 Phototherapy Beauty Mask for Skin Rejuvenation",
+        "handle": "led-face-mask-phototherapy-beauty-mask",
+        "images": 2,
+        "tags": "2026, beauty, LED, phototherapy, skincare, trending"
+      },
+      {
+        "id": 8788353253558,
+        "title": "Photon LED Neck Mask \u2014 7-Color Light Therapy for Neck Rejuvenation",
+        "handle": "photon-led-neck-mask",
+        "images": 13,
+        "tags": "beauty, cooling, epic trends, led, light therapy, portable, skincare, summer, trending"
+      }
+    ],
+    "Home Decor": [
+      {
+        "id": 8745141567670,
+        "title": "Acrylic LED Board \u2014 DIY Message Light Sign for Home Decor",
+        "handle": "acrylic-diy-note-led-board",
+        "images": 16,
+        "tags": "decor, desk accessories, epic trends, home, home decor, LED lighting, trending"
+      },
+      {
+        "id": 8760313053366,
+        "title": "BTS 3D LED Night Light \u2014 Colorful Touch Remote Table Lamp",
+        "handle": "bts-usb-touch-remote-colorful",
+        "images": 88,
+        "tags": "ambient lighting, bedroom decor, colorful light, decor, home, kids room, LED lamp, LED light, LED strip, night light, rechargeable light, USB light"
+      },
+      {
+        "id": 8745141633206,
+        "title": "Night Light with Acrylic Engraving \u2014 Personalized LED Bedside Lamp",
+        "handle": "night-light-acrylic-engraving",
+        "images": 66,
+        "tags": "decor, desk accessories, epic trends, home, home decor, LED lighting, trending"
+      },
+      {
+        "id": 8783624732854,
+        "title": "Panda LED Night Light - Rechargeable Touch Control Silicone Lamp for Kids & Nursery (Free Shipping)",
+        "handle": "panda-led-night-light-rechargeable-touch-control-silicone-lamp-for-kids-nursery",
+        "images": 4,
+        "tags": "baby, bedroom, free shipping, gift, kids, LED, night light, no hidden fees, nursery, panda, rechargeable, silicone, touch control"
+      },
+      {
+        "id": 8773969182902,
+        "title": "Stomach Sleeper Pillow \u2014 Thin Ergonomic Pillow for Prone Sleep",
+        "handle": "stomach-sleeper-pillow",
+        "images": 12,
+        "tags": "comfortable stomach sleeping, decor, ergonomic cushion, home, multi-use cushion, phone use pillow, prone position cushion, reading pillow, relaxation pillow, soft supportive pillow, stomach sleeper pillow, versatile support pillow"
+      }
+    ],
+    "Health & Personal Care": [
+      {
+        "id": 8780583043254,
+        "title": "Adjustable Posture Corrector \u2014 Back & Shoulder Support Brace",
+        "handle": "adjustable-posture-corrector-low-back-support-shoulder-brace-belt-for-men-women",
+        "images": 14,
+        "tags": "epic trends, trending"
+      }
+    ],
+    "Cameras & Optics": [
+      {
+        "id": 8773969576118,
+        "title": "AI Smart Glasses \u2014 HD Camera Glasses with Anti-Shake Recording",
+        "handle": "ai-camera-smart-glasses",
+        "images": 24,
+        "tags": "cameras, trail-cameras"
+      },
+      {
+        "id": 8769374781622,
+        "title": "Browning Strike Force 850 Trail Camera \u2014 16MP HD Game Camera 2-Pack",
+        "handle": "2-browning-strike-force-850-extreme-trail-game-camera-16mp-with-16gb-memory-card-btc5hdx",
+        "images": 2,
+        "tags": "cameras, trail-cameras"
+      },
+      {
+        "id": 8769374847158,
+        "title": "Waterproof Trail Camera 58MP \u2014 Night Vision Outdoor Hunting Camera",
+        "handle": "yuyang-tech-pr1000-waterproof-58mp-outdoor-camera",
+        "images": 6,
+        "tags": "cameras, trail-cameras"
+      }
+    ],
+    "General Merchandise": [
+      {
+        "id": 8773970657462,
+        "title": "Auto Double Dog Leash \u2014 Retractable Leash for Two Dogs",
+        "handle": "auto-double-dog-leash",
+        "images": 6,
+        "tags": "Dog, gadgets, Pet, Pet Supplies, trending"
+      },
+      {
+        "id": 8744818475190,
+        "title": "Boxing Target Machine \u2014 Reflex Training for Home Workouts",
+        "handle": "boxing-target-machine",
+        "images": 5,
+        "tags": "epic trends, gadgets, trending"
+      },
+      {
+        "id": 8773970493622,
+        "title": "Cat Sucker Teaser Toy \u2014 Interactive Wall-Mounted Pet Toy",
+        "handle": "cat-sucker-teaser-toy",
+        "images": 19,
+        "tags": "gadgets, trending"
+      },
+      {
+        "id": 8773970952374,
+        "title": "Collagen Lifting Face Mask \u2014 Anti-Aging Moisturizing Sheet Mask",
+        "handle": "collagen-lifting-face-mask",
+        "images": 4,
+        "tags": "gadgets, trending"
+      },
+      {
+        "id": 8773970264246,
+        "title": "Collapsible Silicone Ice Basin \u2014 Foldable Kitchen Sink Container",
+        "handle": "collapsible-silicone-ice-basin",
+        "images": 14,
+        "tags": "gadgets, trending"
+      },
+      {
+        "id": 8773971017910,
+        "title": "Electric Makeup Brush Cleaner \u2014 Spin Dry Wash Machine",
+        "handle": "makeup-brush-cleaner",
+        "images": 14,
+        "tags": "beauty, brush cleaner, gadgets, makeup, trending"
+      },
+      {
+        "id": 8773970460854,
+        "title": "Flapping Bird Cat Toy \u2014 USB Rechargeable Interactive Pet Toy",
+        "handle": "flapping-bird-cat-toy",
+        "images": 11,
+        "tags": "automatic flapping toy, battery-free cat toy, battery-free pet entertainment, bird mimic cat toy, cat entertainment, cat exercise toy, cat hunting toy, cat stimulation toy, chasing toy for cats, durable cat toy, flapping bird cat toy, flapping bird pet toy, gadgets, indoor cat toy, indoor play toy for cats, interactive cat toy, interactive pet toy, pet toy for cats, pet toy for hunting, playful cat toy, quiet cat toy, realistic bird toy, rechargeable bird toy, rechargeable pet toy, trending, USB cat toy, USB rechargeable cat toy"
+      },
+      {
+        "id": 8773970624694,
+        "title": "Glow Restore Hair Mask \u2014 Deep Conditioning Batana Oil Treatment",
+        "handle": "glow-restore-hair-mask",
+        "images": 3,
+        "tags": "Batana Oil, gadgets, Hair Mask, natural ingredients, trending"
+      },
+      {
+        "id": 8773969248438,
+        "title": "Gold-Plated Hip-Hop Gemstone Necklace \u2014 Cuban Link Chain Pendant",
+        "handle": "gold-plated-hip-hop-gemstone-necklace",
+        "images": 20,
+        "tags": "gadgets, trending"
+      },
+      {
+        "id": 8773969510582,
+        "title": "Large-Capacity Mommy Bag \u2014 Diaper Backpack for Baby Essentials",
+        "handle": "large-capacity-mommy-bag",
+        "images": 24,
+        "tags": "gadgets, trending"
+      },
+      {
+        "id": 8750548484278,
+        "title": "Magnetic Tempered Glass Screen Protector \u2014 iPhone Privacy Case",
+        "handle": "magnetic-tempered-glass-shell-screen",
+        "images": 64,
+        "tags": "epic trends, gadgets, trending"
+      },
+      {
+        "id": 8773969313974,
+        "title": "Mini Portable Projector \u2014 HD Home Theater Cinema Display",
+        "handle": "portable-small-projector",
+        "images": 2,
+        "tags": "gadgets, trending"
+      },
+      {
+        "id": 8773970428086,
+        "title": "Miswak Tooth Cleaning Stick \u2014 Natural Teeth Whitening Siwak Brush",
+        "handle": "miswak-tooth-cleaning-stick",
+        "images": 7,
+        "tags": "gadgets, Miswak, Natural Teeth cleaning, Tooth Cleaning, trending"
+      },
+      {
+        "id": 8773970362550,
+        "title": "Nylon Dog Pup Set \u2014 Adjustable Harness & Leash for Small Dogs",
+        "handle": "nylon-pup-set",
+        "images": 34,
+        "tags": "gadgets, trending"
+      },
+      {
+        "id": 8773970133174,
+        "title": "Phone Guitar Clip Stand \u2014 Holder for Sheet Music & Phones",
+        "handle": "phone-guitar-clip-stand",
+        "images": 7,
+        "tags": "gadgets, Guitar, Holder, Phone, trending"
+      },
+      {
+        "id": 8773969969334,
+        "title": "Red Light Therapy Cap \u2014 LED Hair Growth Helmet for Hair Loss",
+        "handle": "red-light-therapy-cap",
+        "images": 5,
+        "tags": "gadgets, trending"
+      },
+      {
+        "id": 8746118250678,
+        "title": "Silicone Foldable Ice Basin \u2014 Collapsible Kitchen Container",
+        "handle": "silicone-foldable-ice-basin",
+        "images": 9,
+        "tags": "epic trends, gadgets, trending"
+      },
+      {
+        "id": 8773968986294,
+        "title": "Slim Graphite Phone Case \u2014 Minimalist Protective Cover",
+        "handle": "half-pack-graphite-case",
+        "images": 97,
+        "tags": "Case, Celular, gadgets, iPhone, Phone, trending"
+      },
+      {
+        "id": 8773969641654,
+        "title": "Women's Insulated Lunch Bag \u2014 Leakproof Thermal Tote for Meals",
+        "handle": "womens-insulated-lunch-bag",
+        "images": 18,
+        "tags": "gadgets, trending"
+      }
+    ],
+    "Lighting": [
+      {
+        "id": 8781349224630,
+        "title": "Azalea Flowers LED Garden Lights - Solar Powered Outdoor Decor",
+        "handle": "azalea-flowers-led-garden-lights-solar-powered-outdoor-decor",
+        "images": 4,
+        "tags": "azalea, garden decor, garden lights, LED lights, outdoor decor, patio lights, solar lights, solar powered"
+      }
+    ],
+    "Baby & Toddler": [
+      {
+        "id": 8773968953526,
+        "title": "Baby Anti-Spit Up Pillow \u2014 Ergonomic Infant Feeding Support",
+        "handle": "baby-anti-spit-up-pillow",
+        "images": 8,
+        "tags": "baby, kids"
+      },
+      {
+        "id": 8773969477814,
+        "title": "Cute Animal Baby Jumpsuit \u2014 Hooded Zipper Onesie for Infants",
+        "handle": "cute-animal-baby-jumpsuit-with-hooded-zipper",
+        "images": 11,
+        "tags": "baby, kids"
+      },
+      {
+        "id": 8781263438006,
+        "title": "Electric Baby Nail Trimmer - 6-in-1 Safe Grooming Kit with LED Light & Filing Heads",
+        "handle": "electric-baby-nail-trimmer-6-in-1-safe-grooming-kit-with-led-light-filing-heads",
+        "images": 1,
+        "tags": "baby essentials, baby grooming, baby nail trimmer, baby safety, baby shower gift, electric nail file, momtok, newborn care, tiktokmademebuyit"
+      },
+      {
+        "id": 8773969379510,
+        "title": "Ergonomic Baby Pillow \u2014 Infant Head Support for Safe Sleep",
+        "handle": "baby-pillow",
+        "images": 7,
+        "tags": "animal shape, baby, baby pillow, children's pillow, infant pillow, kids, soothing pillow"
+      },
+      {
+        "id": 8773969412278,
+        "title": "Inflatable Baby Chair \u2014 Dining & Bath Support Seat for Infants",
+        "handle": "inflatable-baby-chair-for-dining-bath",
+        "images": 19,
+        "tags": "baby, kids"
+      },
+      {
+        "id": 8781263470774,
+        "title": "Kids Night Light Projector - 360\u00b0 Rotating Star Galaxy Lamp with Remote, Timer & 8 Films",
+        "handle": "kids-night-light-projector-360-rotating-star-galaxy-lamp-with-remote-timer-8-films",
+        "images": 2,
+        "tags": "baby shower gift, baby sleep, bedtime routine, kids night light, momtok, night light projector, nursery decor, star projector, tiktokmademebuyit, toddler gift"
+      },
+      {
+        "id": 8773969805494,
+        "title": "Portable Wireless Baby Bottle Warmer \u2014 Travel Milk Heater",
+        "handle": "portable-wireless-baby-bottle-warmer",
+        "images": 12,
+        "tags": "baby, kids"
+      },
+      {
+        "id": 8773969445046,
+        "title": "Soft Baby Quilt \u2014 Nursery Blanket for Crib & Toddler Bed",
+        "handle": "baby-quilt",
+        "images": 24,
+        "tags": "baby, kids"
+      },
+      {
+        "id": 8773968887990,
+        "title": "Toddler Head Protection Pad \u2014 Baby Safety Helmet for Crawling",
+        "handle": "toddler-head-protection-pad",
+        "images": 31,
+        "tags": "baby, kids"
+      }
+    ],
+    "Pet Supplies": [
+      {
+        "id": 8745222144182,
+        "title": "Breathable Travel Safety Strap \u2014 Car Seatbelt for Dogs & Cats",
+        "handle": "breathable-travel-safety-strap-dogs",
+        "images": 14,
+        "tags": "animals, epic trends, pets, trending"
+      },
+      {
+        "id": 8745179578550,
+        "title": "Cat Self Groomer Wall Corner Scratcher \u2014 with Catnip Included",
+        "handle": "cat-self-groomer-wall-corner",
+        "images": 13,
+        "tags": "animals, epic trends, pets, trending"
+      },
+      {
+        "id": 8784690413750,
+        "title": "ChillPaws Self-Cooling Pet Mat \u2014 Ice Silk Summer Bed for Dogs & Cats",
+        "handle": "cooling-pet-mat-ice-silk-summer-bed",
+        "images": 37,
+        "tags": "cat, cooling, dog, epic trends, pet supplies, pets, portable, summer, trending"
+      },
+      {
+        "id": 8784587161782,
+        "title": "ChillPaws Self-Cooling Pet Mat \u2014 No Water, No Electricity Needed",
+        "handle": "chillpaws\u2122-self-cooling-pet-mat-no-water-no-electricity-just-cool-comfort",
+        "images": 2,
+        "tags": "dog cooling pad, gel cooling mat, no electricity cooling, pet cooling mat, pet mat, self cooling, summer pet essentials, tiktok viral, trending pet product"
+      },
+      {
+        "id": 8755862601910,
+        "title": "Collapsible Silicone Dog Bowl \u2014 Portable Travel Pet Feeder",
+        "handle": "collapsible-silicone-dog-bowl-pets",
+        "images": 16,
+        "tags": "animals, colorful, durable, foldable, hydration, multisize, petcare, pets, portable, tpr, travel, washable"
+      },
+      {
+        "id": 8780292522166,
+        "title": "Dog Snuffle Mat - Interactive Puzzle Feeding Mat for Dogs & Cats | Slow Feeder & Stress Relief",
+        "handle": "dog-snuffle-mat-interactive-puzzle-feeding-mat-for-dogs-cats-slow-feeder-stress-relief",
+        "images": 1,
+        "tags": "anxiety relief dog, cat puzzle feeder, dog enrichment, dog mental stimulation, dog puzzle toy, foraging mat, interactive dog toy, pet tok, slow feeder, snuffle mat, tiktok viral"
+      },
+      {
+        "id": 8768587497654,
+        "title": "Interactive Dog Tumbler Feeder Toy \u2014 Slow Food Puzzle Dispenser",
+        "handle": "interactive-dog-tumbler-feeder-toy",
+        "images": 8,
+        "tags": "animals, automatic pet feeder, cat feeder, cat toys, dog feeder, dog toys, interactive pet toys, pet accessories, pet feeder, pet supplies, pets, puzzle toys"
+      },
+      {
+        "id": 8745223684278,
+        "title": "Mini Cat Spoon \u2014 Stainless Steel Novelty Stirring Spoon",
+        "handle": "mini-cat-stainless-steel-spoon",
+        "images": 9,
+        "tags": "animals, epic trends, pets, trending"
+      },
+      {
+        "id": 8773971083446,
+        "title": "Pet Cleaning Gloves & Wipes \u2014 Bath Brush for Dogs & Cats",
+        "handle": "pet-cleaning-gloves-wipes",
+        "images": 17,
+        "tags": "animals, cat grooming essentials, disposable pet gloves, dog cleaning wipes, gentle pet cleaner, pet care wipes, pet cleaning wipes, pet grooming wipes, pet hygiene wipes, pets"
+      },
+      {
+        "id": 8773969346742,
+        "title": "Pet Ear Cleaner 50ml \u2014 Gentle Dog & Cat Ear Wash Solution",
+        "handle": "pet-ear-cleaner-50ml",
+        "images": 6,
+        "tags": "animals, cat ear cleaner, dog and cat ear care, dog ear cleaning solution, ear infection prevention pets, ear mite treatment pets, gentle pet ear wash, pet ear cleaner, pet health and hygiene, pet hygiene liquid, pets, safe ear cleanser for pets"
+      },
+      {
+        "id": 8773970722998,
+        "title": "Pet Grooming Comb \u2014 Deshedding Brush for Dogs & Cats",
+        "handle": "pet-grooming-comb",
+        "images": 8,
+        "tags": "animals, detangling pet comb, ergonomic grooming brush, farm animal grooming tool, horse grooming tool, livestock grooming accessory, loose hair remover comb, pet grooming comb, pets"
+      },
+      {
+        "id": 8773970854070,
+        "title": "Pet Hair Removal Broom & Mop \u2014 Floor Cleaning Tool for Dog & Cat Hair",
+        "handle": "pet-hair-removal-broom-mop",
+        "images": 13,
+        "tags": "animals, pets"
+      },
+      {
+        "id": 8773969871030,
+        "title": "Pet Hair Spray Brush \u2014 Deshedding Tool for Dogs & Cats",
+        "handle": "pet-hair-spray-brush",
+        "images": 6,
+        "tags": "animals, Brush, Fur, Pet, pets"
+      },
+      {
+        "id": 8773970559158,
+        "title": "Pet Odor Eliminator \u2014 Litter Box Deodorizer for Cats & Dogs",
+        "handle": "pet-odor-eliminator-for-litter-boxes",
+        "images": 6,
+        "tags": "animals, pets"
+      },
+      {
+        "id": 8780292063414,
+        "title": "Pet Steam Brush - 2-in-1 Steam Grooming Brush for Dogs & Cats | Removes Loose Fur & Dander",
+        "handle": "pet-steam-brush-2-in-1-steam-grooming-brush-for-dogs-cats-removes-loose-fur-dander",
+        "images": 3,
+        "tags": "cat grooming, deshedding tool, dog grooming, pet hair remover, pet steam brush, pet tok, steam brush for cats, steam brush for dogs, tiktok mademe buyit, viral pet product"
+      },
+      {
+        "id": 8784690708662,
+        "title": "Pet Tent with Cooling Mat \u2014 Ice Silk Summer Bed for Dogs & Cats",
+        "handle": "pet-tent-with-cooling-mat",
+        "images": 22,
+        "tags": "cat, cooling, dog, epic trends, pet supplies, pets, portable, summer, trending"
+      },
+      {
+        "id": 8780469469366,
+        "title": "Remote Dog Training Collar Set \u2014 2600FT Range, 2 Collars",
+        "handle": "2600-ft-remote-dog-shock-training-2-collar-set-rechargeable-waterproof-lcd-pet",
+        "images": 12,
+        "tags": "cat, dog, epic trends, pet supplies, pets, trending"
+      },
+      {
+        "id": 8768586383542,
+        "title": "Smart Automatic Pet Feeder - WiFi APP Control, Voice Recorder, Programmable Timer",
+        "handle": "smart-automatic-pet-feeder-wifi-app-control",
+        "images": 14,
+        "tags": "animals, app control pet feeder, automatic cat feeder, automatic dog feeder, automatic feeder, automatic pet feeder, cat feeder, dog feeder, pet accessories, pet feeder, pet food dispenser, pet supplies, pets, programmable pet feeder, smart pet feeder, wifi cat feeder, wifi pet feeder"
+      },
+      {
+        "id": 8769373896886,
+        "title": "Smart Cat Ball \u2014 USB Rechargeable Interactive Pet Toy",
+        "handle": "smart-cat-ball-usb-rechargeable-pet-toy-one-piece",
+        "images": 2,
+        "tags": "animals, pets"
+      },
+      {
+        "id": 8780296290486,
+        "title": "SteamCare Pet Grooming Brush \u2014 Deshedding Tool for Dogs & Cats",
+        "handle": "steamcare-pet-grooming-brush",
+        "images": 9,
+        "tags": "allhairtypes, detangling, ergonomic, grooming, massaging, petbrush, petcare, portable, rechargeable, steambrush"
+      }
+    ],
+    "Home & Garden": [
+      {
+        "id": 8773950996662,
+        "title": "Casdon Dyson Cordless Vacuum Toy \u2014 Officially Licensed Kids Vacuum",
+        "handle": "casdon-dyson-cordless-vacuum-blue-interactive-officially-licensed-toy-dyson-vacuum-for-children-aged-3-realistic-role-play-fun",
+        "images": 2,
+        "tags": "garden, home"
+      },
+      {
+        "id": 8791778132150,
+        "title": "Piskyet Washer Dryer CountertopLaundry Countertop with Edge Rails27.5\" Depth x 54\" Wood Countertop for Washer and DryerLaundry Machine Topper for Laundry Room Organization and Storage(Grey)",
+        "handle": "piskyet-washer-dryer-countertoplaundry-countertop-with-edge-rails27-5-depth-x-54-wood-countertop-for-washer-and-dryerlaundry-machine-topper-for-laundry-room-organization-and-storagegrey",
+        "images": 2,
+        "tags": ""
+      }
+    ],
+    "EMBROIDERY": [
+      {
+        "id": 8777924313270,
+        "title": "Classic Dad Hat \u2014 Adjustable Embroidered Baseball Cap",
+        "handle": "dad-hat",
+        "images": 6,
+        "tags": "embroidery, epic trends, trending"
+      }
+    ],
+    "Home & Kitchen": [
+      {
+        "id": 8779637063862,
+        "title": "Collapsible Silicone Strainer \u2014 Foldable Kitchen Colander for Pasta",
+        "handle": "collapsible-silicone-strainer-for-pots-and-noodles",
+        "images": 5,
+        "tags": "cooking, epic trends, home, kitchen, trending"
+      },
+      {
+        "id": 8789687173302,
+        "title": "Electric Spin Scrubber 2024 New Bathroom Shower Cleaner Cordless Cleaning Brush with 2 Speeds and 6 Replaceable Brush Heads Cleaning Supplies Adjustable Extension Handle for Tub Tile Floor Kitchen",
+        "handle": "electric-spin-scrubber-2024-new-bathroom-shower-cleaner-cordless-cleaning-brush-with-2-speeds-and-6-replaceable-brush-heads-cleaning-supplies-adjustable-extension-handle-for-tub-tile-floor-kitchen",
+        "images": 2,
+        "tags": ""
+      },
+      {
+        "id": 8779798479030,
+        "title": "Handheld Garment Steamer - Wet & Dry Dual-Use Portable Fabric Steamer",
+        "handle": "steam-pressing-machines-rotating-handheld-garment-steamer-wet-and-dry-dual-use",
+        "images": 16,
+        "tags": "clothing care, fabric steamer, garment steamer, handheld steamer, home appliance, portable steamer, travel steamer, wrinkle remover"
+      },
+      {
+        "id": 8780332171446,
+        "title": "Multi-Use Cleaning Brush \u2014 Wet & Dry Floor & Window Scrubber",
+        "handle": "multi-use-cleaning-brush-for-wet-and-dry-use-single",
+        "images": 1,
+        "tags": "bulk, compact, durable, efficient, home, lightweight, plastic, scrubbing, stylish, versatile"
+      }
+    ],
+    "Beauty & Nail Supplies": [
+      {
+        "id": 8745178661046,
+        "title": "Colostrum Powder Supplement \u2014 Immune Support for Health & Wellness",
+        "handle": "mentor-colostrum-powder-supplement-humans",
+        "images": 2,
+        "tags": "beauty, beauty products, epic trends, personal care, skincare, trending"
+      },
+      {
+        "id": 8745172959414,
+        "title": "soieho Hair Clippers for Men - Professional Cordless Beard Trimmer",
+        "handle": "soieho-hair-clippers-men-professional",
+        "images": 4,
+        "tags": "beauty, epic trends, skincare, trending"
+      }
+    ],
+    "Kitchen & Dining": [
+      {
+        "id": 8791777804470,
+        "title": "Electric Dessert Maker for Ice Cream and Yogurt",
+        "handle": "electric-dessert-maker-for-ice-cream-and-yogurt",
+        "images": 5,
+        "tags": ""
+      },
+      {
+        "id": 8789938045110,
+        "title": "Elite Gourmet EHB1015 Immersion Hand Blender 500 Watts 2 Speed Mixing with Stainless Steel Blades Detachable Wand Stick Mixer Smoothies Baby Food Soup Black",
+        "handle": "elite-gourmet-ehb1015-immersion-hand-blender-500-watts-2-speed-mixing-with-stainless-steel-blades-detachable-wand-stick-mixer-smoothies-baby-food-soup-black",
+        "images": 6,
+        "tags": "500watt, detachable, easywash, gourmet, handheld, lightweight, non-slip, smoothies, stainlesssteel, twospeed"
+      },
+      {
+        "id": 8779595514038,
+        "title": "Glass Olive Oil Sprayer - 2-in-1 Spray & Pour Dispenser for Air Fryer Cooking BBQ Salad",
+        "handle": "glass-olive-oil-sprayer-2-in-1-spray-pour-dispenser-for-air-fryer-cooking-bbq-salad",
+        "images": 3,
+        "tags": "air fryer accessory, cooking oil dispenser, hometok, kitchen essential, kitchen gadget, olive oil sprayer, tiktok viral, tiktokmademebuyit, viral product"
+      },
+      {
+        "id": 8791777870006,
+        "title": "Lovely Creative Ice Cream Mold",
+        "handle": "lovely-creative-ice-cream-mold",
+        "images": 3,
+        "tags": ""
+      },
+      {
+        "id": 8779595579574,
+        "title": "Silicone Clip-On Pot Strainer - Universal Heat-Resistant Pasta Strainer for All Pots & Pans",
+        "handle": "silicone-clip-on-pot-strainer-universal-heat-resistant-pasta-strainer-for-all-pots-pans",
+        "images": 3,
+        "tags": "cleantok, clip on strainer, hometok, kitchen gadget, pasta strainer, pot strainer, silicone colander, tiktok viral, tiktokmademebuyit, viral product"
+      }
+    ],
+    "Pet Grooming": [
+      {
+        "id": 8789831090358,
+        "title": "Electric Pet Nail Grinder \u2014 Quiet USB Rechargeable Trimmer for Dogs & Cats with LED Light",
+        "handle": "electric-pet-nail-grinder-quiet-usb-rechargeable-trimmer-for-dogs-cats-with-led-light",
+        "images": 0,
+        "tags": "cat, dog, electric, grooming, nail grinder, pet, trending"
+      }
+    ],
+    "Toys": [
+      {
+        "id": 8784224125110,
+        "title": "Fireworks Spin Gyro LED Fidget Spinner - Spark Effect Rotating Toy for Kids & Adults",
+        "handle": "fireworks-spin-gyro-led-rotating-fidget-toy",
+        "images": 20,
+        "tags": "fidget spinner, fidget toy, fireworks spinner, gaming toy, LED toy, sensory toy, spinning gyro, stress relief, TikTok viral"
+      }
+    ],
+    "Kitchen Gadgets": [
+      {
+        "id": 8789831352502,
+        "title": "Handheld Immersion Blender \u2014 Electric Kitchen Stick Blender for Smoothies, Soups & Baby Food",
+        "handle": "handheld-immersion-blender-electric-kitchen-stick-blender-for-smoothies-soups-baby-food",
+        "images": 5,
+        "tags": "baby food, blender, handheld, kitchen, smoothies, soups, trending"
+      }
+    ],
+    "Hair Styling": [
+      {
+        "id": 8779844092086,
+        "title": "Heatless Hair Curlers \u2014 Overnight Jumbo Flexi Rod Set",
+        "handle": "lanzhire-jumbo-heatless-hair-curlers-for-overnight-curls-blowout-flexi-rod-with-ribbon-no-heat-curlers-to-sleep-in-soft-overnight-heatless-rods-for-all-hair-types",
+        "images": 4,
+        "tags": "beauty, comfort, epic trends, hair care, home, sleep, styling, trending"
+      },
+      {
+        "id": 8779665768630,
+        "title": "Heatless Hair Curling Set - Overnight Curls No Heat Damage",
+        "handle": "heatless-hair-curling-set-overnight-curls-no-heat-damage",
+        "images": 1,
+        "tags": "beauty, curly hair, hair accessories, hair curler, heatless curls, no heat styling, overnight curls, tiktok viral"
+      },
+      {
+        "id": 8780331778230,
+        "title": "Satin Heatless Curling Set \u2014 Overnight Hair Curlers No Heat Damage",
+        "handle": "zilampu-satin-heatless-curling-set-heatless-curls-overnight-hair-curler-70-no-heat-curls-hair-curlers-to-sleep-in-overnight-curls-headband-9-pcs-hair-curlers-no-heat-for-women-all-hair-types",
+        "images": 2,
+        "tags": "allhairtypes, curler, frizz-free, gentle, giftready, heatless, nodamage, overnight, satin, sleepin"
+      }
+    ],
+    "facial roller": [
+      {
+        "id": 8750883111094,
+        "title": "Jade Roller & Gua Sha Gift Box \u2014 Facial Massage Beauty Set",
+        "handle": "jade-roller-gua-sha-gift",
+        "images": 5,
+        "tags": "beauty, epic trends, skincare, trending"
+      }
+    ],
+    "Wellness Jewelry": [
+      {
+        "id": 8789831155894,
+        "title": "Magnetic 4-in-1 Wellness Bracelet \u2014 Adjustable Copper Therapy Bracelet for Pain Relief & Energy Balance",
+        "handle": "magnetic-4-in-1-wellness-bracelet-adjustable-copper-therapy-bracelet-for-pain-relief-energy-balance",
+        "images": 0,
+        "tags": "copper, jewelry, magnetic bracelet, therapy, trending, wellness"
+      }
+    ],
+    "Fitness": [
+      {
+        "id": 8781349552310,
+        "title": "Men's Sauna Waist Trainer \u2014 Body Shaper Slimming Belt for Workouts",
+        "handle": "mens-sauna-body-shaper-waist-trainer-slimming-belt",
+        "images": 1,
+        "tags": "body shaper, fitness, gym accessories, men fitness, sauna belt, slimming belt, sweat belt, waist trainer, weight loss, workout gear"
+      },
+      {
+        "id": 8778684989622,
+        "title": "Resistance Bands Set \u2014 Home Fitness Workout Exercise Bands",
+        "handle": "resistance-bands-set-home-fitness-workout",
+        "images": 1,
+        "tags": "2026, fitness, strength, trending, workout"
+      }
+    ],
+    "Tech Gadget": [
+      {
+        "id": 8778685153462,
+        "title": "Mini Portable Projector \u2014 HD Video Entertainment Cinema Display",
+        "handle": "mini-portable-projector-hd-video-entertainment",
+        "images": 1,
+        "tags": "2026, entertainment, projector, tech, trending"
+      }
+    ],
+    "Sporting Goods": [
+      {
+        "id": 8781109100726,
+        "title": "Pilates Circle & Resistance Bands Set \u2014 Home Fitness Workout Kit",
+        "handle": "multifunctional-pilates-circle-and-resistance-bands",
+        "images": 12,
+        "tags": "epic trends, exercise, fitness, home gym, trending, workout"
+      }
+    ],
+    "Baby & Kids": [
+      {
+        "id": 8754742165686,
+        "title": "Seamless Comfortable Underwear \u2014 All-Day Soft Briefs",
+        "handle": "seamless-comfortable-underwear-all-day",
+        "images": 6,
+        "tags": "baby, breathable, comfortable, everyday, flexible, highwaist, hiplift, kids, linen, multicolor, onesize, seamless"
+      }
+    ],
+    "Home Lighting": [
+      {
+        "id": 8784785473718,
+        "title": "Smart Magnetic LED Cabinet Light - Under Cabinet Lighting",
+        "handle": "smart-magnetic-led-cabinet-light-under-cabinet-lighting",
+        "images": 10,
+        "tags": "home improvement, kitchen lighting, LED cabinet light, magnetic light, motion sensor light, rechargeable light, smart light, under cabinet light"
+      }
+    ],
+    "Pet Toys": [
+      {
+        "id": 8778622173366,
+        "title": "Smart Motion-Activated Cat Toy Ball - USB Rechargeable Interactive Pet Toy",
+        "handle": "smart-motion-activated-cat-toy-ball-usb-rechargeable-interactive-pet-toy",
+        "images": 4,
+        "tags": "automatic, cat toy, indoor cats, interactive, motion-activated, pet supplies, smart toy, tiktok viral, USB rechargeable"
+      }
+    ],
+    "Jewelry": [
+      {
+        "id": 8817461067958,
+        "title": "Stainless Steel Decompression Spinner Ring \u2014 Anxiety & Stress Relief",
+        "handle": "stainless-steel-turning-decompression-gossip-ring-for-all",
+        "images": 16,
+        "tags": "anxiety ring, decompression ring, fidget ring, mens ring, spinner ring, stainless steel ring, stress relief, womens ring"
+      }
+    ],
+    "Party Supplies": [
+      {
+        "id": 8745179971766,
+        "title": "Suspension Chain Wine Rack \u2014 Metal Hanging Bottle Holder",
+        "handle": "suspension-chain-wine-rack-metal",
+        "images": 8,
+        "tags": "21cmheight, chaindesign, copper, easter, electroplated, gold, handcrafted, iron, metalholder, party, silver, wineaccessory"
+      }
+    ]
+  },
+  "recommendations": {
+    "Electronics & Tech": {
+      "pattern": "product_centered",
+      "description": "Product centered, clean background, zoomed in",
+      "expected_boost": "+15-25% CTR on e-commerce",
+      "products": 25
+    },
+    "Pet Supplies": {
+      "pattern": "emotion_face",
+      "description": "Person with surprised/happy face + product",
+      "expected_boost": "+30-50% CTR on TikTok",
+      "products": 20
+    },
+    "General Merchandise": {
+      "pattern": "product_centered",
+      "description": "Product centered, clean background, zoomed in",
+      "expected_boost": "+15-25% CTR on e-commerce",
+      "products": 19
+    },
+    "Beauty & Personal Care": {
+      "pattern": "comparison_split",
+      "description": "Before/after or side-by-side comparison",
+      "expected_boost": "+25-40% CTR on problem-solution products",
+      "products": 13
+    },
+    "Fitness Equipment": {
+      "pattern": "lifestyle_action",
+      "description": "Product being used by a person, action shot",
+      "expected_boost": "+20-35% CTR on social",
+      "products": 12
+    },
+    "": {
+      "pattern": "product_centered",
+      "description": "Product centered, clean background, zoomed in",
+      "expected_boost": "+15-25% CTR on e-commerce",
+      "products": 9
+    },
+    "Baby & Toddler": {
+      "pattern": "product_centered",
+      "description": "Product centered, clean background, zoomed in",
+      "expected_boost": "+15-25% CTR on e-commerce",
+      "products": 9
+    },
+    "Electronics": {
+      "pattern": "product_centered",
+      "description": "Product centered, clean background, zoomed in",
+      "expected_boost": "+15-25% CTR on e-commerce",
+      "products": 8
+    },
+    "Auto Accessories": {
+      "pattern": "minimalist",
+      "description": "Clean product on white/gradient, no text",
+      "expected_boost": "+10-15% CTR on premium/luxury",
+      "products": 6
+    },
+    "Beauty Device": {
+      "pattern": "comparison_split",
+      "description": "Before/after or side-by-side comparison",
+      "expected_boost": "+25-40% CTR on problem-solution products",
+      "products": 5
+    }
+  },
+  "winning_traits": {
+    "colors": {
+      "high_ctr": [
+        "#FF4444",
+        "#FF6600",
+        "#FFCC00",
+        "#00CC66",
+        "#FFFFFF"
+      ],
+      "reason": "Warm colors (red, orange, yellow) grab attention; white creates contrast"
+    },
+    "text_size": {
+      "optimal": "3-6 words, 20%+ of frame",
+      "reason": "TikTok/Reels are watched on mobile \u2014 text must be readable at 1-inch size"
+    },
+    "composition": {
+      "optimal": "Rule of thirds, product in center or left-third, face/emoji top-right",
+      "reason": "Algorithm thumbnails on TikTok show left-biased composition"
+    },
+    "faces": {
+      "optimal": "Expressive faces with mouth open (surprise, joy)",
+      "reason": "Open mouth = 38% higher CTR on average (YouTube/TikTok research)"
+    },
+    "contrast": {
+      "optimal": "High contrast between product and background",
+      "reason": "Stands out in crowded feeds, especially dark mode"
+    }
+  },
+  "thumbnail_patterns": {
+    "product_centered": {
+      "description": "Product centered, clean background, zoomed in",
+      "engagement_boost": "+15-25% CTR on e-commerce",
+      "best_for": [
+        "gadgets",
+        "beauty",
+        "home goods"
+      ]
+    },
+    "lifestyle_action": {
+      "description": "Product being used by a person, action shot",
+      "engagement_boost": "+20-35% CTR on social",
+      "best_for": [
+        "fitness",
+        "kitchen",
+        "pet products"
+      ]
+    },
+    "comparison_split": {
+      "description": "Before/after or side-by-side comparison",
+      "engagement_boost": "+25-40% CTR on problem-solution products",
+      "best_for": [
+        "beauty",
+        "cleaning",
+        "organizing"
+      ]
+    },
+    "text_overlay_bold": {
+      "description": "Product + bold text callout (price, benefit, trending)",
+      "engagement_boost": "+10-20% CTR on TikTok/Reels",
+      "best_for": [
+        "trending products",
+        "deals",
+        "seasonal"
+      ]
+    },
+    "emotion_face": {
+      "description": "Person with surprised/happy face + product",
+      "engagement_boost": "+30-50% CTR on TikTok",
+      "best_for": [
+        "unboxing",
+        "reaction",
+        "viral products"
+      ]
+    },
+    "minimalist": {
+      "description": "Clean product on white/gradient, no text",
+      "engagement_boost": "+10-15% CTR on premium/luxury",
+      "best_for": [
+        "electronics",
+        "jewelry",
+        "premium goods"
+      ]
+    }
+  }
+}

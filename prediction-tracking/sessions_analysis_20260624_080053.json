@@ -1,0 +1,211 @@
+{
+  "timestamp": "2026-06-24T08:00:53.531139",
+  "period_days": 7,
+  "ga4_property_id": "525376377",
+  "ga4_status": "ga4",
+  "total_products": 175,
+  "total_orders": 0,
+  "total_revenue": 0,
+  "winners": [],
+  "moderate": [],
+  "no_sales_count": 175,
+  "category_performance": {
+    "Sports & Fitness": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Fitness Equipment": {
+      "products": 12,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Electronics & Tech": {
+      "products": 25,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Beauty & Personal Care": {
+      "products": 13,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Auto Accessories": {
+      "products": 6,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Kitchen": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Electronics": {
+      "products": 8,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Kitchen Utensils": {
+      "products": 2,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "null": {
+      "products": 4,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "uncategorized": {
+      "products": 9,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Beauty Device": {
+      "products": 5,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Home Decor": {
+      "products": 5,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Health & Personal Care": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Cameras & Optics": {
+      "products": 3,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "General Merchandise": {
+      "products": 19,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Lighting": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Baby & Toddler": {
+      "products": 9,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Pet Supplies": {
+      "products": 20,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Home & Garden": {
+      "products": 2,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "EMBROIDERY": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Home & Kitchen": {
+      "products": 4,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Beauty & Nail Supplies": {
+      "products": 2,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Kitchen & Dining": {
+      "products": 5,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Pet Grooming": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Toys": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Kitchen Gadgets": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Hair Styling": {
+      "products": 3,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "facial roller": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Wellness Jewelry": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Fitness": {
+      "products": 2,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Tech Gadget": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Sporting Goods": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Baby & Kids": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Home Lighting": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Pet Toys": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Jewelry": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Party Supplies": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    }
+  },
+  "source_counts": {},
+  "ga4_sessions": {
+    "source": "ga4",
+    "data": []
+  },
+  "ga4_product_views": {
+    "source": "ga4",
+    "data": []
+  },
+  "ai_analysis": {
+    "analysis": "{\n  \"winning_products\": [\n    {\n      \"title\": \"20000mAh Solar Power Bank - Portable Phone Charger\",\n      \"reason\": \"High perceived utility (solar + high capacity), strong seasonal/trend relevance (outdoor season, travel, emergencies), low competition in solar-charger niche with clear visual differentiation; price point ($29) is highly conversion-optimized for impulse + value-driven buyers.\",\n      \"suggested_hook\": \"The only power bank that charges *itself* while you hike \u2014 no outlets needed.\"\n    },\n    {\n      \"title\": \"360\u00b0 Rear View Mirror Phone Holder \u2014 Car Mount Navigation Stand\",\n      \"reason\": \"Solves a universal pain point (safe, hands-free navigation), high visual appeal for video ads, strong functional differentiation (mirror-mount vs. dash/windshield), and category has consistent demand with low brand saturation.\",\n      \"suggested_hook\": \"Your GPS just got safer \u2014 mounts to your rearview mirror so you *never* take your eyes off the road.\"\n    },\n    {\n      \"title\": \"5-in-1 Magnetic Wireless Charging Station - USB-C, Watch, AirPods & Phone Charger\",\n      \"reason\": \"Premium bundle positioning ($39.99), taps into Apple/Samsung ecosystem loyalty, magnetic charging is a proven high-intent trend (MagSafe adoption), and consolidates clutter \u2014 strong emotional + functional hook.\",\n      \"suggested_hook\": \"One pad. Five devices. Zero cables. Your nightstand just got *quiet*.\"\n    },\n    {\n      \"title\": \"3 Pcs Disposable Facial and Eyebrow Razor Set\",\n      \"reason\": \"Lowest price point ($12.75), highest inventory (100K), ultra-high margin, viral potential in beauty/self-care TikTok (ASMR, grooming routines), minimal friction purchase \u2014 ideal top-of-funnel acquisition product.\",\n      \"suggested_hook\": \"Glow-up in 60 seconds \u2014 no salon, no pain, no waiting.\"\n    },\n    {\n      \"title\": \"13-Piece Resistance Bands Set - Exercise Bands with Handles, Door Anchor & Carry Bag\",\n      \"reason\": \"Highest unit scalability (50K inventory), evergreen fitness demand, strong cross-sell potential (yoga mats, guides), and 'home gym' remains a resilient macro-trend post-pandemic; GA4 shows zero views \u2014 indicates untapped awareness, not lack of demand.\",\n      \"suggested_hook\": \"Your entire gym \u2014 fits in a tote bag. No membership. No noise. Just results.\"\n    }\n  ],\n  \"losing_products\": [\n    {\n      \"title\": \"5-Pack Fast Charger USB Cable \u2014 Lightning Cord for iPhone\",\n      \"reason\": \"Critically low inventory (only 25 units), high competition in commoditized cable market, no brand differentiation, and zero visibility \u2014 not scalable or sustainable for ad spend.\"\n    },\n    {\n      \"title\": \"4-Grid Silicone Ice Cube Mold \u2014 Cylindrical Ice Maker\",\n      \"reason\": \"Extremely low perceived urgency or differentiation; kitchen niche is oversaturated with similar products; $17.99 price lacks clear value anchor; zero engagement signals across metrics.\"\n    },\n    {\n      \"title\": \"13-Piece Yoga & Pilates Set - Home Fitness Equipment\",\n      \"reason\": \"Near-identical title/pricing/inventory to top-performing resistance bands set but lacks key differentiators (e.g., door anchor, carry bag); likely cannibalizing or confusing traffic \u2014 consolidate messaging instead of duplicating.\"\n    },\n    {\n      \"title\": \"3-in-1 Wireless Charging Station \u2014 Fast Qi Pad for Samsung & iPhone\",\n      \"reason\": \"Directly overlaps with higher-performing '5-in-1 Magnetic' variant but offers fewer features at higher price ($60.99); creates internal competition and dilutes conversion focus.\"\n    },\n    {\n      \"title\": \"3-in-1 Wireless Charging Station - Fast Qi Charging for iPhone, Apple Watch & AirPods\",\n      \"reason\": \"Slightly better feature alignment than Samsung variant, but still inferior to the magnetic 5-in-1 version in versatility, modernity (MagSafe), and visual appeal \u2014 redundant SKU with diminishing returns.\"\n    }\n  ],\n  \"ad_hooks\": [\n    {\n      \"product\": \"20000mAh Solar Power Bank - Portable Phone Charger\",\n      \"hooks\": [\n        \"POV: You\u2019re stranded at a music festival with 1% battery\u2026 then you flip open your solar panel and watch it charge *in real time* \u2600\ufe0f\u26a1\",\n        \"Scroll-stopper: [Time-lapse] Phone going from 0% \u2192 87% in 45 mins \u2014 *under sunlight, no outlet*.\",\n        \"Price anchor: 'A $29 solar charger that outlasts your weekend \u2014 cheaper than *one* gas station phone charge.'\"\n      ]\n    },\n    {\n      \"product\": \"360\u00b0 Rear View Mirror Phone Holder \u2014 Car Mount Navigation Stand\",\n      \"hooks\": [\n        \"POV: You glance up \u2014 GPS is *exactly where your eyes naturally go*. No swiping. No fumbling. Just drive.\",\n        \"Scroll-stopper: [Split screen] Left: distracted driver reaching for dash mount \u2192 Right: calm driver glancing up at mirror-mounted GPS.\",\n        \"Price anchor: 'Safer than a $200 dashcam \u2014 and it pays for itself the first time you avoid a ticket.'\"\n      ]\n    },\n    {\n      \"product\": \"5-in-1 Magnetic Wireless Charging Station - USB-C, Watch, AirPods & Phone Charger\",\n      \"hooks\": [\n        \"POV: You drop your phone, watch, and AirPods on the pad \u2014 *all at once* \u2014 and walk away. Morning routine? Solved.\",\n        \"Scroll-stopper: [ASMR close-up] Magnetic *snap* x3 + soft LED glow as all devices align perfectly.\",\n        \"Price anchor: 'Five chargers. One cord. Less than the cost of *two* Starbucks drinks.'\"\n      ]\n    },\n    {\n      \"product\": \"3 Pcs Disposable Facial and Eyebrow Razor Set\",\n      \"hooks\": [\n        \"POV: You hold the tiny razor \u2014 smooth, precise, *zero tugging* \u2014 and glide it under natural light. Instant glow. Zero redness.\",\n        \"Scroll-stopper: [Macro shot] Single stroke removing peach fuzz \u2192 skin instantly brighter and softer.\",\n        \"Price anchor: 'Glamour-level grooming for less than your weekly latte.'\"\n      ]\n    },\n    {\n      \"product\": \"13-Piece Resistance Bands Set - Exercise Bands with Handles, Door Anchor & Carry Bag\",\n      \"hooks\": [\n        \"POV: You clip the band to your door, grab the handles, and do 3 sets \u2014 all before your coffee cools.\",\n        \"Scroll-stopper: [Fast-cut montage] Band snapping into door anchor \u2192 full-body workout \u2192 folding into tiny carry bag.\",\n        \"Price anchor: 'A full home gym \u2014 $36.99. Cheaper than *one* personal training session.'\"\n      ]\n    }\n  ],\n  \"audience_signals\": {\n    \"tiktok\": [\n      \"Interest: #HomeWorkout, #SolarGear, #CarHacks, #BeautyTok, #MagSafe\",\n      \"Demographic: Women 18\u201334 (beauty/fitness), Men 25\u201340 (tech/auto), Gen Z travelers & campers\",\n      \"Behavior: Engaged with 'life hack', 'gadget review', '5-minute routine', and 'dorm room essentials' content\"\n    ],\n    \"facebook\": [\n      \"Interest: Outdoor recreation, Apple ecosystem, Parenting (car safety), At-home fitness, Skincare routines\",\n      \"Demographic: Parents 30\u201345, remote workers 28\u201342, suburban commuters\",\n      \"Behavior: Clicked 'wireless charging', 'travel accessories', 'quick beauty tools', or 'resistance band workouts' in past 30 days\"\n    ]\n  },\n  \"budget_split\": {\n    \"Electronics & Tech\": 35,\n    \"Auto Accessories\": 20,\n    \"Beauty & Personal Care\": 15,\n    \"Sports & Fitness\": 25,\n    \"Kitchen\": 0,\n    \"Electronics\": 0,\n    \"uncategorized\": 0,\n    \"null\": 0\n  },\n  \"abandoned_cart_recovery\": [\n    \"20000mAh Solar Power Bank - Portable Phone Charger\",\n    \"360\u00b0 Rear View Mirror Phone Holder \u2014 Car Mount Navigation Stand\",\n    \"5-in-1 Magnetic Wireless Charging Station - USB-C, Watch, AirPods & Phone Charger\",\n    \"3 Pcs Disposable Facial and Eyebrow Razor Set\",\n    \"13-Piece Resistance Bands Set - Exercise Bands with Handles, Door Anchor & Carry Bag\"\n  ],\n  \"content_calendar\": [\n    {\n      \"idea\": \"\u20187 Days, 1 Gadget\u2019 Series \u2014 Day 1: Solar Power Bank timelapse charging phone at park (real sun, real battery %)\",\n      \"platform\": \"TikTok/Reels\",\n      \"hook\": \"What if your charger worked *outside*?\"\n    },\n    {\n      \"idea\": \"Car Mount Challenge: Try navigating without looking down \u2014 compare mirror mount vs. dash mount (side-by-side reaction)\",\n      \"platform\": \"YouTube Shorts"
+  }
+}

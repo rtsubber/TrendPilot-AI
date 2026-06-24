@@ -1,0 +1,106 @@
+{
+  "timestamp": "2026-06-23T14:09:18.749468+00:00",
+  "phase": "attention",
+  "primary_signal": "video_performance",
+  "secondary_signal": "sales_data",
+  "thresholds": {
+    "views_high": 500,
+    "views_medium": 200,
+    "engagement_rate_high": 0.05,
+    "engagement_rate_low": 0.02,
+    "save_rate_high": 0.01,
+    "share_rate_high": 0.005,
+    "sales_high": 3,
+    "sales_low": 1
+  },
+  "original_scores": {
+    "pet": 60.0,
+    "kitchen": 105.0,
+    "fitness": 44.0,
+    "beauty": 50,
+    "tech": 45,
+    "default": 50
+  },
+  "updated_scores": {
+    "pet": 60.0,
+    "kitchen": 105.0,
+    "fitness": 44.0,
+    "beauty": 50,
+    "tech": 45,
+    "default": 50
+  },
+  "video_performances": [
+    {
+      "product_name": "Cat Toy",
+      "product_category": "pet",
+      "views": 463,
+      "likes": 14,
+      "comments": 2,
+      "shares": 0,
+      "saves": 5,
+      "watch_time_pct": 0.65,
+      "platform": "tiktok"
+    },
+    {
+      "product_name": "Kitchen Chopper",
+      "product_category": "kitchen",
+      "views": 699,
+      "likes": 18,
+      "comments": 3,
+      "shares": 1,
+      "saves": 8,
+      "watch_time_pct": 0.72,
+      "platform": "tiktok"
+    },
+    {
+      "product_name": "Boxing Trainer",
+      "product_category": "fitness",
+      "views": 469,
+      "likes": 12,
+      "comments": 1,
+      "shares": 0,
+      "saves": 3,
+      "watch_time_pct": 0.55,
+      "platform": "tiktok"
+    }
+  ],
+  "performance_analyses": [
+    {
+      "views": 463,
+      "total_engagement": 21,
+      "engagement_rate": 0.0454,
+      "save_rate": 0.0108,
+      "share_rate": 0.0,
+      "watch_time_pct": 0.65,
+      "performance_tier": "average",
+      "retention": "okay",
+      "recommended_action": "moderate",
+      "category_multiplier": 0.8
+    },
+    {
+      "views": 699,
+      "total_engagement": 30,
+      "engagement_rate": 0.0429,
+      "save_rate": 0.0114,
+      "share_rate": 0.0014,
+      "watch_time_pct": 0.72,
+      "performance_tier": "useful",
+      "retention": "strong",
+      "recommended_action": "double_down",
+      "category_multiplier": 1.5
+    },
+    {
+      "views": 469,
+      "total_engagement": 16,
+      "engagement_rate": 0.0341,
+      "save_rate": 0.0064,
+      "share_rate": 0.0,
+      "watch_time_pct": 0.55,
+      "performance_tier": "average",
+      "retention": "okay",
+      "recommended_action": "moderate",
+      "category_multiplier": 0.8
+    }
+  ],
+  "content_recommendations": "{\n  \"category\": \"pet\",\n  \"performance_tier\": \"low\",\n  \"what_worked\": \"Decent watch time (65%) suggests the core content held attention once viewers stayed \u2014 likely due to relatable cat behavior or visual cuteness. The 5 saves indicate some perceived utility or shareable moment (e.g., cat reacting to toy), though not enough to drive virality.\",\n  \"what_didnt\": \"Very low views (463) and engagement rates: like rate = 3.0%, comment rate = 0.4%, share rate = 0% \u2014 signals weak discovery and poor hook. Low shares/saves suggest the value prop wasn\u2019t instantly clear or emotionally compelling in the first 1\u20132 seconds. No comments implies no conversational trigger (e.g., no 'Which toy does YOUR cat destroy first?' prompt).\",\n  \"next_video_tips\": [\n    \"Open with a *zero-second hook*: Start mid-action \u2014 e.g., cat pouncing on toy *before* any text/logo appears (no intro screen, no voiceover delay).\",\n    \"Add bold, contrasting text overlay in first frame: 'THIS TOY STOPS CAT BOREDOM IN 3 SECONDS' \u2014 paired with quick-cut proof (cat immediately engaged).\",\n    \"Include a UGC-style callout: 'Tag a cat parent who needs this' + on-screen arrow pointing to comment button \u2014 boosts comments and algorithmic ranking.\",\n    \"Use trending pet audio (e.g., sped-up 'Oh No' or 'Cats Are Liquid') synced to cat\u2019s first reaction \u2014 increases sound-on retention.\"\n  ],\n  \"continue_category\": true\n}"
+}

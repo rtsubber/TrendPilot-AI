@@ -1,0 +1,65 @@
+{
+  "timestamp": "20260624_090858",
+  "trends": [
+    {
+      "product_name_cn": "\u51b0\u611f\u9632\u6652\u51b0\u8896",
+      "product_name_en": "Cooling UV-Protective Arm Sleeves",
+      "category_cn": "\u6237\u5916\u9632\u6652\u670d\u9970",
+      "category_en": "Outdoor Sun Protection Apparel",
+      "trend_description": "Ultra-thin, hydrogel-infused arm sleeves with instant cooling sensation (\u2018bing gan\u2019 effect) are exploding on Xiaohongshu and Douyin\u2014especially among Gen Z commuters, cyclists, and outdoor workers. Viral duets show temperature drops of 3\u20135\u00b0C on skin within 10 seconds of wear, paired with ASMR \u2018crinkle-snap\u2019 audio.",
+      "crossover_score": 92,
+      "crossover_reasoning": "Directly maps to US demand for functional heat relief (e.g., Coolcore, Columbia Omni-Freeze), but adds TikTok-native sensory appeal: visual temperature contrast (thermal cam demos), satisfying texture ASMR, and summer 'heat anxiety' cultural resonance. Low barrier to entry\u2014no sizing, no language dependency.",
+      "timing_weeks": 6,
+      "viral_potential_us": 9,
+      "price_range_us": "$14.99\u2013$19.99",
+      "key_features": [
+        "Phase-change hydrogel cooling layer (rechargeable via cold water)",
+        "UPF 50+ + breathable mesh ventilation zones",
+        "Seamless 3D-knit for zero chafing",
+        "Foldable into own pouch (fits in palm)",
+        "TikTok-optimized matte-black/icy-blue color variants"
+      ],
+      "marketing_angle_us": "The 10-Second Heat Reset: Wear it. Feel the chill. Film the thermal cam drop. #HeatHack"
+    },
+    {
+      "product_name_cn": "\u78c1\u5438\u6298\u53e0\u5316\u5986\u955c\uff08\u5e26\u73af\u5f62\u706f\uff09",
+      "product_name_en": "Magnetic Foldable Ring Light Mirror",
+      "category_cn": "\u7f8e\u5986\u5de5\u5177",
+      "category_en": "Beauty Tools",
+      "trend_description": "Compact, dual-sided (magnifying + regular), magnetically hinged mirrors with adjustable 3-color ring lighting are dominating Xiaohongshu \u2018get ready with me\u2019 content. Key differentiator: ultra-quiet magnetic snap (ASMR-friendly) and USB-C rechargeable battery lasting 8+ hours at full brightness.",
+      "crossover_score": 87,
+      "crossover_reasoning": "Strong alignment with US TikTok beauty creators\u2019 need for portable, studio-grade lighting in small spaces (dorms, apartments, travel). The magnetic fold mechanism solves a real pain point (bulkiness of traditional ring lights) and enables viral \u2018one-handed open\u2019 demos. Already gaining traction organically via cross-posted GRWM clips.",
+      "timing_weeks": 4,
+      "viral_potential_us": 8,
+      "price_range_us": "$39.99\u2013$49.99",
+      "key_features": [
+        "360\u00b0 magnetic hinge for one-hand folding/unfolding",
+        "Adjustable CCT (3000K\u20136500K) + 10 brightness levels",
+        "Dual-sided mirror (5x magnification + 1x plane)",
+        "USB-C rechargeable (no AA batteries)",
+        "Slim profile: 0.8\" thick when folded"
+      ],
+      "marketing_angle_us": "Your Ring Light Just Got a Personality \u2014 Quiet. Smart. Fits in Your Makeup Bag. #MirrorMoment"
+    },
+    {
+      "product_name_cn": "\u53ef\u98df\u7528\u73ab\u7470\u76d0\u68d2",
+      "product_name_en": "Edible Rose Salt Lollipops",
+      "category_cn": "\u65b0\u5f0f\u96f6\u98df",
+      "category_en": "Novelty Food & Snacks",
+      "trend_description": "Hand-poured, artisanal lollipops made from Himalayan pink salt, organic rose extract, and natural fruit acids\u2014marketed as \u2018tongue-tingle therapy\u2019 for stress relief and focus. Viral on Douyin via ASMR \u2018crunch-suck-crackle\u2019 videos and \u2018study snack\u2019 positioning (paired with Pomodoro timers).",
+      "crossover_score": 78,
+      "crossover_reasoning": "Taps into converging US trends: functional candy (e.g., Olly, Viteyes), ASMR food content, and Gen Z\u2019s embrace of \u2018weird wellness\u2019. However, regulatory scrutiny (FDA labeling for salt content) and taste acclimation may slow adoption. Strongest crossover path is via TikTok micro-influencers in study/self-care niches.",
+      "timing_weeks": 10,
+      "viral_potential_us": 7,
+      "price_range_us": "$4.49\u2013$5.99 per 3-pack",
+      "key_features": [
+        "25mg sodium per pop (functional dose, not indulgent)",
+        "Zero added sugar; sweetened with erythritol + monk fruit",
+        "Rose aroma + mild sour tingle (malic acid)",
+        "Compostable rice-paper wrapper + recyclable bamboo stick",
+        "Calming pastel packaging with minimalist typography"
+      ],
+      "marketing_angle_us": "Not Candy. Not Supplements. Tongue-Tingle Therapy\u2122 \u2014 For When Your Brain Needs a Reset. #SaltSuckFocus"
+    }
+  ]
+}

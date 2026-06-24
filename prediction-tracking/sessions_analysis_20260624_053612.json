@@ -1,0 +1,210 @@
+{
+  "timestamp": "2026-06-24T05:36:12.831068",
+  "period_days": 7,
+  "ga4_property_id": "525376377",
+  "ga4_status": "ga4",
+  "total_products": 175,
+  "total_orders": 0,
+  "total_revenue": 0,
+  "winners": [],
+  "moderate": [],
+  "no_sales_count": 175,
+  "category_performance": {
+    "Sports & Fitness": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Fitness Equipment": {
+      "products": 12,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Electronics & Tech": {
+      "products": 25,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Beauty & Personal Care": {
+      "products": 13,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Auto Accessories": {
+      "products": 6,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Kitchen": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Electronics": {
+      "products": 8,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Kitchen Utensils": {
+      "products": 2,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "null": {
+      "products": 4,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "uncategorized": {
+      "products": 9,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Beauty Device": {
+      "products": 5,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Home Decor": {
+      "products": 5,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Health & Personal Care": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Cameras & Optics": {
+      "products": 3,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "General Merchandise": {
+      "products": 19,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Lighting": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Baby & Toddler": {
+      "products": 9,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Pet Supplies": {
+      "products": 20,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Home & Garden": {
+      "products": 2,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "EMBROIDERY": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Home & Kitchen": {
+      "products": 4,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Beauty & Nail Supplies": {
+      "products": 2,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Kitchen & Dining": {
+      "products": 5,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Pet Grooming": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Toys": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Kitchen Gadgets": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Hair Styling": {
+      "products": 3,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "facial roller": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Wellness Jewelry": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Fitness": {
+      "products": 2,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Tech Gadget": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Sporting Goods": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Baby & Kids": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Home Lighting": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Pet Toys": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Jewelry": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    },
+    "Party Supplies": {
+      "products": 1,
+      "units": 0,
+      "revenue": 0.0
+    }
+  },
+  "source_counts": {},
+  "ga4_sessions": {
+    "source": "ga4",
+    "data": []
+  },
+  "ga4_product_views": {
+    "source": "mock",
+    "note": "GA4 data not yet available \u2014 property was just created.",
+    "data": []
+  },
+  "ai_analysis": null
+}

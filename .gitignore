@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+.token
+*_token
+*_key
+*_secret
+credentials.json
+service-account.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project-specific
+.shopify_token
+.fb_page_token
+.brandboost_fb_token
+.twitter_keys
+.groq_key
+.anthropic_key
+.newsapi_key
+.fal_key
+.gog_refresh_token
+.google_client_secret.json
+
+# Data (too large or sensitive for repo)
+trendpilot-data/
+video-output/
+product-images/
+logs/
+*.mp4
+*.png
+*.jpg
+*.mp3
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS
+Thumbs.db

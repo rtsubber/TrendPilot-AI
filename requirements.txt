@@ -1,0 +1,22 @@
+# TrendPilot AI - Python Dependencies
+
+# Core
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Qwen / DashScope API (Alibaba Cloud)
+dashscope>=1.14.0
+openai>=1.12.0  # DashScope compatible-mode uses OpenAI SDK format
+
+# Shopify
+shopify>=1.0.0
+
+# Google Analytics
+google-analytics-data>=0.18.0
+google-auth>=2.23.0
+
+# Image processing (for thumbnail optimizer)
+Pillow>=10.0.0
+
+# Data handling
+python-dateutil>=2.8.0

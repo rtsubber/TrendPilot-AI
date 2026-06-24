@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-06-24T04:27:43.914685",
+  "period_days": 7,
+  "total_products": 0,
+  "total_orders": 0,
+  "total_revenue": 0,
+  "total_units": 0,
+  "avg_order_value": 0,
+  "conversion_rate": 0,
+  "abandoned_carts": 0,
+  "abandoned_revenue_lost": 0,
+  "winners": [],
+  "moderate": [],
+  "no_sales_count": 0,
+  "category_performance": {},
+  "source_counts": {},
+  "daily_revenue": {},
+  "ai_analysis": {
+    "winning_products": [],
+    "losing_products": [],
+    "ad_hooks": {},
+    "audience_signals": [],
+    "budget_split": {},
+    "abandoned_cart_recovery": [],
+    "content_calendar": []
+  }
+}
