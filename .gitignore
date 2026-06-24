@@ -49,9 +49,10 @@ video-output/
 product-images/
 logs/
 *.mp4
-*.png
 *.jpg
 *.mp3
+# Keep architecture diagram PNG
+!architecture/architecture-diagram.png
 
 # Virtual environments
 venv/
