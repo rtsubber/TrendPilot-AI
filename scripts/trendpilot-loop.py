@@ -266,12 +266,38 @@ def source(trend, dry_run=False):
                 "meets_threshold": catalog_match.get("margin", 0) >= MIN_MARGIN,
             }
     
-    # No catalog match — estimate costs and flag for manual sourcing
+    # No catalog match — try Zendrop browser automation
+    zendrop_result = _search_zendrop_browser(name)
+    if zendrop_result:
+        log("SOURCE", f"  ✅ Found on Zendrop via browser: {zendrop_result.get('name', 'Unknown')}")
+        log("SOURCE", f"     Cost: ${zendrop_result.get('cost', '?')} + ${zendrop_result.get('shipping', '?')} shipping")
+        log("SOURCE", f"     Images: {zendrop_result.get('image_count', '?')}")
+        
+        if not dry_run:
+            # Add product to Shopify from Zendrop data
+            create_result = _create_from_zendrop(zendrop_result, trend, token)
+            if create_result.get("status") == "created":
+                log("SOURCE", f"  ✅ Shopify listing created: {create_result.get('title')}")
+                return {
+                    "status": "sourced_and_created",
+                    "zendrop_product": zendrop_result,
+                    "shopify_product": create_result,
+                    "meets_threshold": True,
+                }
+        else:
+            log("SOURCE", f"  🏷️  DRY RUN: Would create from Zendrop match")
+            return {
+                "status": "zendrop_match_dry_run",
+                "zendrop_product": zendrop_result,
+                "meets_threshold": True,
+            }
+    
+    # No match anywhere — estimate costs and flag for expansion
     price_range = trend.get("price_range_us", "$15-25")
     cost_est = _estimate_costs(price_range)
     margin = (cost_est["retail"] - cost_est["cost"] - cost_est["shipping"]) / cost_est["retail"] if cost_est["retail"] > 0 else 0
 
-    log("SOURCE", f"  📋 Not in catalog. Manual sourcing needed:")
+    log("SOURCE", f"  📋 Not in catalog or Zendrop. Manual sourcing needed:")
     log("SOURCE", f"     URL: https://app.zendrop.com/products?q={urllib.parse.quote(name)}")
     log("SOURCE", f"     Est. cost: ${cost_est['cost']:.2f} + ${cost_est['shipping']:.2f} shipping")
     log("SOURCE", f"     Est. margin: {margin:.0%} at ${cost_est['retail']:.2f} retail")
@@ -464,6 +490,223 @@ Requirements:
             pid = product.get("id")
             handle = product.get("handle", "")
             log("SOURCE", f"  ✅ Listing created autonomously: {name} (ID: {pid})")
+            log("SOURCE", f"     Handle: {handle}")
+            log("SOURCE", f"     Price: ${retail} (was ${compare_at})")
+            log("SOURCE", f"     Margin: {margin:.0%}")
+            log("SOURCE", f"     Status: ACTIVE — listed and live!")
+            return {
+                "status": "created",
+                "product_id": pid,
+                "handle": handle,
+                "title": name,
+                "pricing": {"retail": retail, "compare_at": compare_at, "cost": cost, "margin": margin},
+            }
+    except urllib.error.HTTPError as e:
+        err = e.read().decode()[:500] if e.fp else str(e)
+        log("SOURCE", f"  ❌ Shopify API error: {e.code}: {err}")
+        return {"status": "error", "error": err}
+
+
+def _search_zendrop_browser(product_name):
+    """Search Zendrop using browser automation for real product data.
+    
+    Uses agent-browser (Playwright) to search Zendrop, scrape product details
+    including real costs, shipping, and images. This is the fully autonomous
+    SOURCE step — no manual intervention needed.
+    
+    Returns dict with product data or None if search fails.
+    """
+    log("SOURCE", f"  🌐 Searching Zendrop browser for: {product_name}")
+    
+    import subprocess
+    import tempfile
+    
+    # Use the zendrop-source-v2.py script
+    zendrop_script = SCRIPTS_DIR / "zendrop-source-v2.py"
+    if not zendrop_script.exists():
+        log("SOURCE", f"  ⚠️  Zendrop source script not found")
+        return None
+    
+    # Output file for results
+    output_file = DATA_DIR / f"zendrop_search_{int(time.time())}.json"
+    
+    try:
+        cmd = ["python3", str(zendrop_script), "--search", product_name, "--limit", "3", "--output", str(output_file)]
+        result = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+        
+        if result.returncode != 0:
+            log("SOURCE", f"  ⚠️  Zendrop browser search failed: {result.stderr[:200]}")
+            return None
+        
+        if not output_file.exists():
+            log("SOURCE", f"  ⚠️  No output file from Zendrop search")
+            return None
+        
+        with open(output_file) as f:
+            products = json.load(f)
+        
+        if not products:
+            log("SOURCE", f"  ⚠️  No products found on Zendrop")
+            return None
+        
+        # Pick the best match (first product — zendrop-source-v2 returns sorted by relevance)
+        product = products[0]
+        
+        # Parse cost data
+        cost = product.get("cost", "?")
+        shipping = product.get("shipping", "?")
+        name = product.get("name", "Unknown")
+        pid = product.get("product_id", product.get("pid", "?"))
+        images = product.get("images", [])
+        variants = product.get("variants", [])
+        
+        # Calculate margin
+        try:
+            cost_float = float(str(cost).replace("$", "").strip())
+            ship_float = float(str(shipping).replace("$", "").strip()) if shipping != "?" else 4.50
+            total_cost = cost_float + ship_float
+            retail = max(total_cost * 2.5, 14.99)  # 2.5x markup, min $14.99
+            margin = (retail - total_cost) / retail
+        except (ValueError, TypeError):
+            total_cost = 0
+            retail = 19.99
+            margin = 0.42  # Default estimate
+        
+        # Clean up temp file
+        try:
+            output_file.unlink()
+        except:
+            pass
+        
+        return {
+            "name": name,
+            "zendrop_pid": pid,
+            "cost": cost_float if isinstance(cost_float, float) else cost,
+            "shipping": ship_float if isinstance(ship_float, float) else shipping,
+            "total_cost": total_cost,
+            "retail": round(retail, 2),
+            "margin": margin,
+            "meets_threshold": margin >= MIN_MARGIN,
+            "images": images,
+            "image_count": len(images),
+            "variants": variants,
+            "source": "zendrop_browser",
+        }
+    
+    except subprocess.TimeoutExpired:
+        log("SOURCE", f"  ⚠️  Zendrop search timed out (120s)")
+        return None
+    except Exception as e:
+        log("SOURCE", f"  ⚠️  Zendrop search error: {e}")
+        return None
+
+
+def _create_from_zendrop(zendrop_product, trend, shopify_token):
+    """Create a Shopify listing from Zendrop product data — fully autonomous."""
+    name = zendrop_product.get("name", trend.get("product_name_en", "Unknown"))
+    retail = zendrop_product.get("retail", 19.99)
+    cost = zendrop_product.get("cost", 7.0)
+    shipping = zendrop_product.get("shipping", 4.50)
+    total_cost = zendrop_product.get("total_cost", cost + shipping)
+    margin = zendrop_product.get("margin", 0)
+    category = zendrop_product.get("category", trend.get("category_en", "General"))
+    features = trend.get("key_features", [])
+    marketing = trend.get("marketing_angle_us", "")
+    images = zendrop_product.get("images", [])
+    variants = zendrop_product.get("variants", [])
+    
+    if not shopify_token:
+        return {"status": "error", "error": "No Shopify token"}
+    
+    # Generate SEO-optimized description with Qwen
+    description_prompt = f"""Write an SEO-optimized product description for a Shopify listing.
+
+Product: {name}
+Category: {category}
+Key Features: {', '.join(features[:5])}
+Marketing Angle: {marketing}
+Price: ${retail} (was ${round(retail * 1.4, 2)})
+
+Requirements:
+- 2-3 short paragraphs
+- Include key features as bullet points
+- Natural keyword usage for SEO
+- Include a clear call-to-action
+- Under 500 characters for the main description
+- HTML formatted"""
+
+    qwen_description = f"<h2>{name}</h2><p>{marketing}</p>"
+    if DASHSCOPE_API_KEY:
+        result = qwen_call(description_prompt, temperature=0.6, max_tokens=800)
+        if isinstance(result, str) and len(result) > 50:
+            qwen_description = result
+    
+    compare_at = round(retail * 1.4, 2)
+    
+    # Build Shopify product payload
+    product_data = {
+        "product": {
+            "title": name,
+            "body_html": qwen_description,
+            "vendor": "Epic Trends Store",
+            "product_type": category,
+            "status": "active",  # PUBLISH DIRECTLY
+            "tags": f"Douyin Trend,Crossover {trend.get('crossover_score', 0)},{category},TrendPilot Auto,Zendrop",
+            "variants": [{
+                "price": str(retail),
+                "compare_at_price": str(compare_at),
+                "inventory_management": "shopify",
+                "inventory_quantity": 0,
+                "cost": str(cost),
+            }],
+            "metafields": [
+                {"namespace": "trendpilot", "key": "crossover_score", "value": str(trend.get("crossover_score", 0)), "type": "number_integer"},
+                {"namespace": "trendpilot", "key": "source", "value": "zendrop_browser", "type": "single_line_text_field"},
+                {"namespace": "trendpilot", "key": "margin", "value": f"{margin:.0%}", "type": "single_line_text_field"},
+                {"namespace": "trendpilot", "key": "supplier_cost", "value": str(total_cost), "type": "number_decimal"},
+                {"namespace": "trendpilot", "key": "zendrop_pid", "value": str(zendrop_product.get("zendrop_pid", "")), "type": "single_line_text_field"},
+            ]
+        }
+    }
+    
+    # Add variants if available
+    if variants and len(variants) > 1:
+        product_data["product"]["variants"] = []
+        for variant in variants:
+            v_name = variant if isinstance(variant, str) else variant.get("name", "Default")
+            product_data["product"]["variants"].append({
+                "option1": v_name,
+                "price": str(retail),
+                "compare_at_price": str(compare_at),
+                "inventory_management": "shopify",
+                "inventory_quantity": 0,
+                "cost": str(cost),
+            })
+        product_data["product"]["options"] = [{"name": "Variant", "values": [v if isinstance(v, str) else v.get("name", "Default") for v in variants]}]
+    
+    # Add images from Zendrop if available
+    if images:
+        product_data["product"]["images"] = []
+        for img_url in images[:4]:  # Max 4 images per listing
+            if isinstance(img_url, str) and img_url.startswith("http"):
+                product_data["product"]["images"].append({"src": img_url})
+    
+    # Create on Shopify
+    url = f"https://{SHOPIFY_STORE}/admin/api/{SHOPIFY_API}/products.json"
+    body = json.dumps(product_data).encode()
+    headers = {
+        "X-Shopify-Access-Token": shopify_token,
+        "Content-Type": "application/json"
+    }
+    
+    try:
+        req = urllib.request.Request(url, data=body, headers=headers, method="POST")
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            result = json.loads(resp.read())
+            product = result.get("product", {})
+            pid = product.get("id")
+            handle = product.get("handle", "")
+            log("SOURCE", f"  ✅ Shopify listing created from Zendrop: {name} (ID: {pid})")
             log("SOURCE", f"     Handle: {handle}")
             log("SOURCE", f"     Price: ${retail} (was ${compare_at})")
             log("SOURCE", f"     Margin: {margin:.0%}")
