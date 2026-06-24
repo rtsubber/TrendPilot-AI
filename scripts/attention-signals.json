@@ -1,0 +1,103 @@
+{
+  "last_updated": "2026-06-24T22:15:00Z",
+  "source": "manual_collection",
+  "tiktok_videos": [
+    {
+      "id": "cat_toy_001",
+      "title": "Cat Toy Interactive",
+      "category": "Pet Supplies",
+      "views": 463,
+      "likes": 14,
+      "shares": 0,
+      "comments": 0,
+      "posted_date": "2026-06-15",
+      "engagement_rate": 3.02,
+      "notes": "First pet video, decent views for new account"
+    },
+    {
+      "id": "kitchen_chopper_001",
+      "title": "Electric Garlic Chopper",
+      "category": "Kitchen",
+      "views": 699,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "posted_date": "2026-06-16",
+      "engagement_rate": 0.0,
+      "notes": "Best performing video by views"
+    },
+    {
+      "id": "boxing_001",
+      "title": "Boxing/Fitness Product",
+      "category": "Sports & Fitness",
+      "views": 469,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "posted_date": "2026-06-17",
+      "engagement_rate": 0.0,
+      "notes": "Decent views, mid-range performance"
+    }
+  ],
+  "category_performance": {
+    "Kitchen": {
+      "views": 699,
+      "likes": 0,
+      "videos": 1,
+      "avg_views_per_video": 699,
+      "signal": "strong",
+      "weight": 1.35
+    },
+    "Pet Supplies": {
+      "views": 463,
+      "likes": 14,
+      "videos": 1,
+      "avg_views_per_video": 463,
+      "engagement_rate": 3.02,
+      "signal": "moderate",
+      "weight": 1.15
+    },
+    "Sports & Fitness": {
+      "views": 469,
+      "likes": 0,
+      "videos": 1,
+      "avg_views_per_video": 469,
+      "signal": "moderate",
+      "weight": 1.10
+    }
+  },
+  "cross_signal_summary": {
+    "kitchen": {
+      "tiktok_views": 699,
+      "fb_engagement": "unknown_no_api_scope",
+      "ga4_sessions": "pending_24_48h",
+      "signal_count": 1,
+      "status": "watch_list",
+      "note": "Highest views but only 1 signal. Need GA4 or FB confirmation before boosting."
+    },
+    "pet_supplies": {
+      "tiktok_views": 463,
+      "tiktok_likes": 14,
+      "fb_engagement": "unknown_no_api_scope",
+      "ga4_sessions": "pending_24_48h",
+      "signal_count": 1,
+      "status": "watch_list",
+      "note": "Engagement rate 3.02% is good. Likes signal purchase consideration."
+    },
+    "sports_fitness": {
+      "tiktok_views": 469,
+      "fb_engagement": "unknown_no_api_scope",
+      "ga4_sessions": "pending_24_48h",
+      "signal_count": 1,
+      "status": "watch_list",
+      "note": "Moderate views, no engagement data yet."
+    }
+  },
+  "adjustment_rules": {
+    "cross_signal_confirmation": "Require 2-of-3 signals (TikTok, Facebook, GA4) before boosting category weight above 1.2x",
+    "category_diversity_cap": "No category gets more than 40% of promotion budget based on attention alone",
+    "increment_rule": "Shift promotion budget in 20% increments, no wholesale pivots",
+    "save_vs_like": "Saves > Shares > Likes for purchase intent. Likes = curiosity, Saves = consideration",
+    "graduation_trigger": "When any product hits 10+ sales, overlay revenue data and reweight. Attention signals become supporting context, not primary driver."
+  }
+}
