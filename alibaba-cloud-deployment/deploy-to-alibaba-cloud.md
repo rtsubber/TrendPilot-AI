@@ -122,9 +122,9 @@ resources:
 Create a `.env` file (or set via Function Compute console):
 
 ```env
-DASHSCOPE_API_KEY=sk-your-dashscope-key
+DASHSCOPE_API_KEY=<your-dashscope-api-key>
 SHOPIFY_STORE=your-store.myshopify.com
-SHOPIFY_TOKEN=shpat_your_token
+SHOPIFY_TOKEN=<your-shopify-access-token>
 GA4_PROPERTY_ID=your_property_id
 ```
 

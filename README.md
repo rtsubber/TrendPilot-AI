@@ -136,11 +136,11 @@ Create a `.env` file in the project root:
 
 ```env
 # Qwen Cloud API (required)
-DASHSCOPE_API_KEY=sk-your-key-here
+DASHSCOPE_API_KEY=<your-dashscope-api-key>
 
 # Shopify (required for publish + sales loop)
 SHOPIFY_STORE=your-store.myshopify.com
-SHOPIFY_TOKEN=shpat_your_token_here
+SHOPIFY_TOKEN=<your-shopify-access-token>
 
 # GA4 (optional, for session loop)
 GA4_PROPERTY_ID=your_property_id
@@ -148,10 +148,10 @@ GOOGLE_APPLICATION_CREDENTIALS=path/to/service-account.json
 
 # Zendrop (optional, for sourcing)
 ZENDROP_EMAIL=your@email.com
-ZENDROP_PASSWORD=your_password
+ZENDROP_PASSWORD=<your-zendrop-password>
 
 # Social media APIs (optional, for publish step)
-FB_PAGE_TOKEN=your_facebook_page_token
+FB_PAGE_TOKEN=<your-facebook-page-token>
 TIKTOK_SESSION_ID=your_tiktok_session
 ```
 
