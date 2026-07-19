@@ -176,7 +176,7 @@ def get_facebook_engagement(days=30):
     
     for page_name, token_file, page_id in [
         ("Epic Trends Store", FB_TOKEN_FILE, "1051260758060321"),
-        ("BrandBoost Studio", BB_TOKEN_FILE, "1141435739052851"),
+        ("Sublett Labs", BB_TOKEN_FILE, "1141435739052851"),
     ]:
         if not token_file.exists():
             continue
